@@ -38,9 +38,9 @@
         <span style="font-size: 19px; color: #888888; font-weight: 400; font-family: ui-monospace, SFMono-Regular, monospace; white-space: nowrap; flex-shrink: 0;">[ 例: Claude Code ]</span>
       </div>
       <div class="route-desc">
-        如果主 Agent 自己在对话里连续执行七八次 Grep 试错，中间产生的大量未命中输出和无关代码片段，很快就会占满主对话的上下文窗口。<br><br>
+        前几页讨论的是如何让单次 Grep 更快、更准。但复杂的代码搜索往往要反复换关键词、读文件。如果每轮试错都留在主 Agent 的对话里，无关结果就会挤占主线推理的上下文。<br><br>
         架构上的解法是把探索任务交给独立的 <span class="route-highlight">Sub Agent（子 Agent）</span>。子 Agent 在自己独立的上下文窗口里并行尝试关键词、顺着引用链排查文件。<br><br>
-        等查找完成后，子 Agent 只把确认相关的文件路径和关键代码位置摘要交回主 Agent。中间试错过程随子会话销毁，不再污染主线推理。
+        等查找完成后，子 Agent 只把确认相关的文件路径和关键代码位置摘要交回主 Agent。中间的搜索试错留在子会话，不必全部带回主线。Grep 仍是底层工具，改变的是搜索任务的组织方式。
       </div>
     </div>
 
