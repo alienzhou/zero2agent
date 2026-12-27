@@ -2,11 +2,11 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=1080"><title>Zero2Agent S004 · 08 · 按 Ctrl-C，为什么不一定回到 Agent？</title><link rel="stylesheet" href="course.css"></head>
 <body><article class="sheet lesson " data-page="08" data-sources="C10 C18 C20">
 <header class="page-header" data-block><span>Zero2Agent · 按键试验</span><span class="page-number">08</span></header>
-<div class="heading" data-block><h1>按 Ctrl-C，<br>为什么不一定回到 Agent？</h1><p class="deck">先区分：操作当前程序，还是中止整场接管</p></div><div class="content">
+<div class="heading" data-block><h1>按 Ctrl-C，<br>为什么不一定回到 Agent？</h1><p class="deck">先分清：这个按键是发给当前子程序，还是发给外层宿主</p></div><div class="content">
 
-<div class="key-replay" data-block><p class="overline">本机 Node 转录 · 方括号是动作说明</p><pre>&gt; n *  [不回车，按 Ctrl-C]
-&gt;      [清空本行，仍在 Node]</pre></div>
-<div class="exit-routes" data-block><h2>同样输入 .exit，返回位置不同</h2><div><span class="overline">第 2 页 · 直接启动 Node</span><p>Node <b>─ .exit →</b> Agent 对话</p></div><div><span class="overline">第 12 页 · 先进入 bash</span><p>Node <b>─ .exit →</b> bash <b>─ exit →</b> 原命令行</p></div><p class="note" data-prose>less 的 q 也是退出当前程序，不会顺带退出外层 bash。</p></div>
-<div class="key-scenarios"><section class="host-key" data-block><kbd>Ctrl-]</kbd><div><h2>要中止整场接管，用这个键</h2><p data-prose>宿主拦截并清理受管进程；不是把程序切到后台继续跑。</p></div></section></div>
-<p class="note" data-prose data-block>Ctrl-C / D 交给程序与终端模式解释。Ctrl-D 在按行输入的空行上通常表示 EOF，不是通用退出键。</p>
+<div class="key-replay" data-block><p class="overline">在交互 Node 中按 Ctrl-C 的真实表现</p><pre>&gt; n *  [不回车，直接按 Ctrl-C]
+&gt;      [仅清空当前未写完的这一行，仍留在 Node 内]</pre></div>
+<div class="exit-routes" data-block><h2>逐层退出 vs 一键强制收回终端</h2><div><span class="overline">第 2 页 · 直接启动 Node</span><p>Node <b>─ .exit →</b> 回到 Agent 对话</p></div><div><span class="overline">第 12 页 · 先进 bash 再开 Node</span><p>Node <b>─ .exit →</b> 退回 bash <b>─ exit →</b> 回到原命令行</p></div><p class="note" data-prose>同理，在 <code>less</code> 里按 <code>q</code> 只退出分页器本身，不会顺带退出外层 bash。</p></div>
+<div class="key-scenarios"><section class="host-key" data-block><kbd>Ctrl-]</kbd><div><h2>宿主保留的紧急中止键</h2><p data-prose>由外层宿主直接拦截：立即终止整场 PTY 接管并清理受管进程，而不是把程序切去后台。</p></div></section></div>
+<p class="note" data-prose data-block><code>Ctrl-C</code> 与 <code>Ctrl-D</code> 都会原样透传给 PTY 内的子程序解释；只有 <code>Ctrl-]</code> 由宿主独占用于强制收回终端。</p>
 </div></article></body></html>

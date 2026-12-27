@@ -20,7 +20,7 @@
     },
     {
       "file": "02-purpose.html",
-      "title": "把要求写进文档，还要把检查接进程序",
+      "title": "把规范写进文档是软约束，把检查焊进执行链才是硬门禁",
       "number": 2,
       "sources": [
         "O01",
@@ -30,7 +30,7 @@
     },
     {
       "file": "03-stages.html",
-      "title": "前置可以阻止，后置保留已经发生的事实",
+      "title": "前置 Hook 可以阻止副作用，后置 Hook 保留已发生的真实回执",
       "number": 3,
       "sources": [
         "S03",
@@ -40,7 +40,7 @@
     },
     {
       "file": "04-trust.html",
-      "title": "发现配置不会执行，信任要指向当前代码",
+      "title": "光发现配置文件不会自动运行，信任令牌必须绑定脚本的具体版本",
       "number": 4,
       "sources": [
         "S01",
@@ -50,7 +50,7 @@
     },
     {
       "file": "05-before.html",
-      "title": "检查通过也不能扩权，先批准再检查再写入",
+      "title": "前置检查通过也不代表扩权：先过权限门、再过 Hook、再写文件",
       "number": 5,
       "sources": [
         "S03",
@@ -60,7 +60,7 @@
     },
     {
       "file": "06-after.html",
-      "title": "后置检查失败，文件和真实回执仍然存在",
+      "title": "后置检查（afterTool）失败时，已落盘的文件与成功回执依然保留",
       "number": 6,
       "sources": [
         "S03",
@@ -71,7 +71,7 @@
     },
     {
       "file": "07-completion.html",
-      "title": "Hook 通过，原来的完成门槛仍然有效",
+      "title": "beforeComplete 检查通过后，原有的完成门槛依然逐项把关",
       "number": 7,
       "sources": [
         "S01",
@@ -82,7 +82,7 @@
     },
     {
       "file": "08-protocol.html",
-      "title": "控制 JSON 和诊断分开，正文与凭据不默认传入",
+      "title": "stdin 传最小元信息、stdout 收控制 JSON，对话正文与密钥绝不默认传入",
       "number": 8,
       "sources": [
         "S01",
@@ -92,7 +92,7 @@
     },
     {
       "file": "09-guardian.html",
-      "title": "不能只恢复账本，还要终止留下的检查进程",
+      "title": "当宿主遭遇 SIGKILL 强杀时，管道守护进程负责清理残留的 Hook",
       "number": 9,
       "sources": [
         "S02",

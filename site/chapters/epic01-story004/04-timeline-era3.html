@@ -7,14 +7,13 @@
   <link rel="stylesheet" href="_page-shared.css">
   <style>
     .current-badge { display: inline-block; background: #D32F2F; color: #fff; font-size: 20px; padding: 3px 10px; border-radius: 4px; margin-left: 8px; vertical-align: middle; font-weight: bold; }
-    .caveat { margin-top: 10px; background: #1A1A1A; color: #CCCCCC; padding: 14px 18px; font-size: 26px; line-height: 1.4; border-left: 4px solid #D32F2F; }
-    .title { font-size: 48px; }
-    .subtitle { font-size: 30px; margin-bottom: 22px; }
+    .caveat { margin-top: 8px; background: #1A1A1A; color: #CCCCCC; padding: 10px 16px; font-size: 23px; line-height: 1.4; border-left: 4px solid #D32F2F; }
+    .title { font-size: 44px; }
+    .subtitle { font-size: 26px; margin-bottom: 18px; }
     .caveat strong { color: #F4F1EA; }
-    /* 本页含 4 卡 + 注意框，最密，收紧步距与卡片内边距 */
-    .tl-step { margin-bottom: 8px; }
-    .tl-card { padding: 13px 22px; }
-    .tl-product { margin-top: 4px; }
+    .tl-step { margin-bottom: 6px; }
+    .tl-card { padding: 11px 20px; }
+    .tl-product { margin-top: 2px; }
   </style>
 </head>
 <body>
@@ -24,16 +23,16 @@
       <span class="serif">Zero2Agent • 时间线</span>
       <span class="page-num serif">04</span>
     </div>
-    <div class="title serif">2025–2026：一个值得留意的趋势</div>
-    <div class="subtitle">模型变强后，部分教学性指令开始收缩</div>
+    <div class="title serif">2025–2026：System 更精炼，分工更明确</div>
+    <div class="subtitle">模型自带工具调用先验后，手把手教语法的长篇指令明显收缩</div>
     <div class="content timeline">
       <div class="tl-step">
         <div class="tl-year mono">2025</div>
         <div class="tl-node"></div>
         <div class="tl-card">
           <div class="tl-label mono">ERA 3 · TOOLS</div>
-          <div class="tl-event">工具说明离开 System</div>
-          <div class="tl-desc">工具描述彻底外移，System 只留策略</div>
+          <div class="tl-event">工具字段说明不再重复写进 System</div>
+          <div class="tl-desc">参数格式完全由 Tool Schema 承载，System 只保留何时用何工具的原则</div>
           <div class="tl-product mono">→ OpenAI Codex CLI</div>
         </div>
       </div>
@@ -42,9 +41,9 @@
         <div class="tl-node"></div>
         <div class="tl-card">
           <div class="tl-label mono">MINIMAL</div>
-          <div class="tl-event">极简 base prompt</div>
-          <div class="tl-desc">Pi ~150 词 base，信任预训练能力</div>
-          <div class="tl-product mono">→ Pi agent</div>
+          <div class="tl-event">精简 Base Prompt</div>
+          <div class="tl-desc">Pi 仅保留约 150 词基础提示，减少冗余说教对模型注意力的稀释</div>
+          <div class="tl-product mono">→ Pi Agent</div>
         </div>
       </div>
       <div class="tl-step">
@@ -52,9 +51,9 @@
         <div class="tl-node"></div>
         <div class="tl-card">
           <div class="tl-label mono">MODEL-SPEC</div>
-          <div class="tl-event">同框架，不同模型不同 prompt</div>
-          <div class="tl-desc">gpt-5-codex 67 行 vs gpt-5.1 330 行</div>
-          <div class="tl-product mono">→ 针对模型单独重写</div>
+          <div class="tl-event">同一套 Harness，按模型定制提示词</div>
+          <div class="tl-desc">例如 Codex CLI 针对不同模型维护不同长度与侧重点的指令模板</div>
+          <div class="tl-product mono">→ 按模型特性单独调优</div>
         </div>
       </div>
       <div class="tl-step current">
@@ -62,15 +61,15 @@
         <div class="tl-node"></div>
         <div class="tl-card">
           <div class="tl-label mono">TREND</div>
-          <div class="tl-event">Prompt 侧面印证<span class="current-badge">We Are Here</span></div>
-          <div class="tl-desc">Message List 分工更清晰，静态/动态开始分离</div>
-          <div class="caveat"><strong>注意：</strong>Harness 还管工具编排、循环、上下文。Prompt 只是其中一个侧面。</div>
+          <div class="tl-event">静态与动态彻底分离<span class="current-badge">当前共识</span></div>
+          <div class="tl-desc">静态策略留在顶层吃缓存，动态环境与历史在消息列表里按轮演进</div>
+          <div class="caveat"><strong>边界提示：</strong>Prompt 结构无法替代代码层的权限、预算与循环控制。</div>
         </div>
       </div>
     </div>
     <div class="summary">
       <div class="summary-mark serif">"</div>
-      <div class="summary-text serif">下面用结构图展开：信息该放在哪个通道</div>
+      <div class="summary-text serif">接下来拆开看：一次请求里的各层信息究竟怎么摆。</div>
     </div>
   </div>
 </div>

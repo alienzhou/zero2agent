@@ -19,7 +19,7 @@
     },
     {
       "file": "02-standard.html",
-      "title": "稳定约定写进文件，本次任务留在对话里",
+      "title": "把长期开发约定写进文件，把本次任务要求留在对话里",
       "number": 2,
       "sources": [
         "O01",
@@ -28,7 +28,7 @@
     },
     {
       "file": "03-scope.html",
-      "title": "api 的规则，不能用到旁边的 web",
+      "title": "api 目录下的专属规则，绝不能串到旁边的 web 目录",
       "number": 3,
       "sources": [
         "O01",
@@ -37,7 +37,7 @@
     },
     {
       "file": "04-priority.html",
-      "title": "用户明确要求优先，项目文本不能授予权限",
+      "title": "用户的明确要求优先级最高，而项目文档绝不能授予工具权限",
       "number": 4,
       "sources": [
         "O01",
@@ -47,7 +47,7 @@
     },
     {
       "file": "05-request.html",
-      "title": "规则进入当前请求，不反复追加进对话历史",
+      "title": "项目规则注入当次请求覆盖层，而不反复追加进对话历史",
       "number": 5,
       "sources": [
         "S01",
@@ -56,7 +56,7 @@
     },
     {
       "file": "06-replan.html",
-      "title": "模型第一次写 api，可能还没见过 api 的约定",
+      "title": "模型第一次准备改 api 目录时，可能还没读过 api 的专属约定",
       "number": 6,
       "sources": [
         "S02",
@@ -65,7 +65,7 @@
     },
     {
       "file": "07-changed.html",
-      "title": "批准以后，还要再确认规则版本",
+      "title": "用户按下批准之后，执行前还要再核对一次规则哈希",
       "number": 7,
       "sources": [
         "S02",

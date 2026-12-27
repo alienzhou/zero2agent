@@ -19,7 +19,7 @@
     },
     {
       "file": "02-layers.html",
-      "title": "先知道能做什么，再取这次需要的细节",
+      "title": "先看目录知道有哪些技能，选中后再按需取正文与参考文件",
       "number": 2,
       "sources": [
         "O01",
@@ -29,7 +29,7 @@
     },
     {
       "file": "03-package.html",
-      "title": "目录名、元数据，先让加载器读得懂",
+      "title": "目录名与 frontmatter 元数据对齐，先让加载器稳定识别",
       "number": 3,
       "sources": [
         "O01",
@@ -39,7 +39,7 @@
     },
     {
       "file": "04-selection.html",
-      "title": "用户明确选，模型也能从目录里选",
+      "title": "既可以由你显式指定，也可以由模型看目录后调用 load_skill",
       "number": 4,
       "sources": [
         "S01",
@@ -49,7 +49,7 @@
     },
     {
       "file": "05-before-work.html",
-      "title": "同一批“加载 + 写文件”，不能抢先把文件写了",
+      "title": "同批提出“加载技能 + 写文件”时，决不能没看步骤就抢先把文件写了",
       "number": 5,
       "sources": [
         "S03",
@@ -59,7 +59,7 @@
     },
     {
       "file": "06-resources.html",
-      "title": "相对技能根定位，读取仍要经过当前许可",
+      "title": "参考资源相对于技能根目录解析，读取时同样要过当前权限门",
       "number": 6,
       "sources": [
         "S01",
@@ -69,7 +69,7 @@
     },
     {
       "file": "07-scripts.html",
-      "title": "看到“自动运行”，也不能跳过工具授权",
+      "title": "就算技能文档里写着“自动运行”，也绝不能跳过 terminal 权限门",
       "number": 7,
       "sources": [
         "O01",

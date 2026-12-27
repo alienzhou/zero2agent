@@ -2,19 +2,19 @@
 *{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--paper);color:var(--ink)}
 body{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-kerning:normal;-webkit-font-smoothing:antialiased}
 .serif,h1,h2.platform{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif}
-.sheet{width:1080px;height:1440px;padding:70px 84px;display:flex;flex-direction:column;position:relative;background:var(--paper);color:var(--ink)}
+.sheet{width:1080px;height:1440px;padding:58px 80px;display:flex;flex-direction:column;position:relative;background:var(--paper);color:var(--ink)}
 .page-header{height:48px;display:flex;align-items:flex-start;justify-content:space-between;border-bottom:2px solid var(--ink);font-size:22px;font-weight:650;letter-spacing:1px;flex:none}
 .page-number{color:var(--accent);font:700 28px/1 Georgia,serif}
-.heading{margin-top:42px;flex:none}h1{font-size:64px;line-height:1.18;font-weight:900;letter-spacing:-1px;margin:0;text-wrap:balance}
-.deck{font-size:32px;color:var(--muted);line-height:1.55;margin:22px 0 0;text-wrap:pretty}
-.content{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:32px;padding-top:32px}
+.heading{margin-top:34px;flex:none}h1{font-size:62px;line-height:1.18;font-weight:900;letter-spacing:-1px;margin:0;text-wrap:balance}
+.deck{font-size:31px;color:var(--muted);line-height:1.5;margin:16px 0 0;text-wrap:pretty}
+.content{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:22px;padding-top:20px}
 p{font-size:var(--body);line-height:var(--leading);margin:0;text-wrap:pretty;overflow-wrap:break-word}
 h2{font-size:38px;line-height:1.4;margin:0 0 12px;font-weight:700;text-wrap:pretty}
 h3{font-size:34px;line-height:1.45;margin:0 0 10px;font-weight:700;text-wrap:pretty}
 code,pre,kbd{font-family:"SFMono-Regular",Menlo,Consolas,monospace;font-variant-ligatures:none}
 code{font-size:.91em;background:#E9E4DA;padding:1px 5px;white-space:nowrap}
-pre{font-size:28px;line-height:1.65;margin:0;white-space:pre-wrap;overflow-wrap:normal}
-.note{font-size:30px;line-height:1.65;color:var(--muted)}.accent{color:var(--accent)}.overline{font-size:25px;line-height:1.45;letter-spacing:1.8px;font-weight:650}
+pre{font-size:28px;line-height:1.6;margin:0;white-space:pre-wrap;overflow-wrap:normal}
+.note{font-size:28px;line-height:1.55;color:var(--muted)}.accent{color:var(--accent)}.overline{font-size:25px;line-height:1.45;letter-spacing:1.8px;font-weight:650}
 .tag{font-size:26px;font-weight:700;letter-spacing:1px;margin-bottom:22px;color:var(--muted)}
 .two-columns{display:grid;grid-template-columns:1fr 1fr;gap:42px}.two-columns>section+section{border-left:1px solid var(--line);padding-left:36px}
 .comparison{padding:30px 0}.comparison h2{font-size:36px}.comparison p{font-size:32px}.comparison .note{font-size:28px;margin-top:24px}
@@ -63,7 +63,7 @@ kbd{font-size:34px;line-height:1.5;border:2px solid var(--ink);padding:10px 16px
 .stream-break{color:#F1A69D;font-size:28px;margin-top:22px}.decision-list section{display:grid;grid-template-columns:92px 1fr;gap:25px;padding:22px 0;border-bottom:1px solid var(--line)}.decision-list section>span{font-size:29px;font-weight:700;color:var(--accent)}.decision-list h2{font-size:34px}.decision-list p{font-size:32px}
 .reset-command{display:flex;gap:30px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:32px}.reset-command kbd{font-size:56px;padding:15px 38px;color:var(--accent)}.reset-command p{font-size:34px}.reset-columns{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:16px 0}.reset-columns section+section{border-left:1px solid var(--line);padding-left:32px}.reset-columns h2{font-size:34px;margin:14px 0 18px}.reset-columns p:last-child{font-size:32px}.guard-box{background:var(--panel);padding:30px}.guard-box h2{font-size:36px}.guard-box p{font-size:32px}
 .check-table>div{display:grid;grid-template-columns:225px 1fr;gap:34px;border-bottom:1px solid var(--line);padding:30px 0}.check-table .check-head{border-top:3px solid var(--ink);font-size:27px;font-weight:700;padding:22px 0}.check-table strong{font-size:32px;line-height:1.6}.check-table p{font-size:33px}.test-numbers{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:20px 0}.test-numbers section+section{border-left:1px solid var(--line);padding-left:36px}.test-numbers strong{font:700 80px/1.15 Georgia,serif;color:var(--accent)}.test-numbers p{font-size:30px;margin-top:12px}
-.practice-launch{background:var(--panel);padding:22px 26px}.practice-launch pre{font-size:29px;line-height:1.6}.practice-launch p{font-size:28px;margin-top:14px}.practice-steps section{display:grid;grid-template-columns:55px 1fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}.practice-steps section>span{font:700 43px Georgia,serif;color:var(--accent)}.practice-steps h2{font-size:33px;margin-bottom:10px}.practice-steps p{font-size:31px;line-height:1.55}.lesson[data-page="11"] .content{gap:22px}.lesson[data-page="11"] .note{font-size:28px}.version-note{font-size:27px;line-height:1.5}
+.practice-launch{background:var(--panel);padding:18px 24px}.practice-launch pre{font-size:28px;line-height:1.55}.practice-launch p{font-size:27px;margin-top:10px}.practice-steps section{display:grid;grid-template-columns:55px 1fr;gap:22px;padding:14px 0;border-bottom:1px solid var(--line)}.practice-steps section>span{font:700 42px Georgia,serif;color:var(--accent)}.practice-steps h2{font-size:32px;margin-bottom:8px}.practice-steps p{font-size:30px;line-height:1.5}.lesson[data-page="11"] .content{gap:20px}.lesson[data-page="11"] .note{font-size:28px}.version-note{font-size:26px;line-height:1.48}
 .closing-steps{display:flex;flex-direction:column;gap:34px}.closing-steps section{display:grid;grid-template-columns:65px 1fr;gap:24px}.closing-steps section>span{font:700 38px Georgia,serif;color:var(--accent)}.closing-steps h2{font-size:36px}.closing-steps p{font-size:32px}.closing-brand h2{font-size:47px;line-height:1.5}.closing-brand p:last-child{font-size:29px}
 /* Compaction diagrams preserve the series type scale and encode actual responsibilities. */
 .waterlines{display:grid;grid-template-columns:repeat(3,1fr);border-top:3px solid var(--ink);border-bottom:1px solid var(--line);padding:28px 0;gap:24px}.waterlines>div+div{border-left:1px solid var(--line);padding-left:24px}.waterlines strong{font:700 64px/1.2 Georgia,serif;color:var(--accent);display:block}.waterlines span{display:block;font-size:32px;font-weight:700;margin:16px 0}.waterlines p{font-size:28px;line-height:1.6}

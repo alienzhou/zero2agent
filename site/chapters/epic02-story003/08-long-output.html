@@ -16,15 +16,16 @@
       <span class="serif">Zero2Agent • 核心机制 · 长输出</span>
       <span class="page-num serif">08</span>
     </div>
-    <div class="title serif">输出太长<br>就不放进对话</div>
-    <div class="subtitle">对话能装的字有限，不能全塞进去</div>
+    <div class="title serif">超长输出不截断：<br>全量落盘，按需回读</div>
+    <div class="subtitle">用已有的搜索和读文件工具，替代一刀切砍掉中间内容</div>
     <div class="content prose">
-      <p class="p">一次 build 可能打出很多行。全部放进对话，<span class="hl">对话会装不下</span>。</p>
-      <p class="p">所以工具设<strong>输出上限</strong>（按行数或按大小，数字你自己定）。超了就不留在内存里，写到临时文件。返回的字里不给正文，只给两样：一共多少、文件在哪。</p>
-      <div class="example"><span class="accent">Output:</span> 约四千行（示例）
-<span class="accent">Saved to:</span> /tmp/…（示例路径）</div>
-      <p class="cap">模型看到路径后，用 read_file 或 grep_search 自己去看需要的那几行。</p>
-      <div class="callout">有的工具会截断并写 <b>[truncated]</b>，后面的字就没了。这里不截断：全文在文件里，模型自己打开看。</div>
+      <p class="p">一次全量测试或构建很容易吐出上万行日志。如果直接塞进对话，<span class="hl">瞬间就会挤爆上下文窗口</span>；但如果像传统工具那样直接砍掉中间并塞一句 <code>[truncated]</code>，关键报错行可能刚好被丢掉。</p>
+      <p class="p">本课的做法是设定<strong>输出预算阈值</strong>：一旦超出上限，就把完整输出写入临时日志文件，回执里只返回总规模与文件路径：</p>
+      <div class="example"><span class="accent">Exit code:</span> 1
+<span class="accent">Total:</span> 12,431 lines / 1.2 MB
+<span class="accent">Saved to:</span> /tmp/zero2agent-a3f9c1b2.log</div>
+      <p class="cap">模型拿到日志文件路径后，直接调用 E01 的 <code>grep_search</code> 或 <code>read_file</code> 定位报错行。</p>
+      <div class="callout">这就是工具正交设计的复利：<b>不需要为长日志发明新工具</b>，直接复用已有的文件检索与分段读取即可。</div>
     </div>
   </div>
 </div>

@@ -5,67 +5,67 @@
   "pages": [
     {
       "file": "01-cover.html",
-      "title": "让 Agent 执行命令",
+      "title": "执行命令与进程管理",
       "number": 1
     },
     {
       "file": "02-recap.html",
-      "title": "回顾已有工具",
+      "title": "能读也能改之后，还缺哪一步",
       "number": 2
     },
     {
       "file": "03-why-terminal.html",
-      "title": "为什么还需要 terminal",
+      "title": "为什么必须引入 terminal 工具",
       "number": 3
     },
     {
       "file": "04-uncertainty.html",
-      "title": "怎样面对外部程序的不确定性",
+      "title": "外部程序带来的三大不确定性",
       "number": 4
     },
     {
       "file": "05-five-map.html",
-      "title": "执行工具的五个问题",
+      "title": "把 terminal 做成产品级工具的五个问题",
       "number": 5
     },
     {
       "file": "06-receipt-text.html",
-      "title": "用文字回执描述执行结果",
+      "title": "回执契约：状态头与带随机 ID 的输出边界",
       "number": 6
     },
     {
       "file": "07-receipt-endings.html",
-      "title": "五种可能的执行状态",
+      "title": "一次命令调用的五种结算结局",
       "number": 7
     },
     {
       "file": "08-long-output.html",
-      "title": "长输出怎样处理",
+      "title": "超长输出不截断：全量落盘，按需回读",
       "number": 8
     },
     {
       "file": "09-no-kill.html",
-      "title": "超时、终止与转后台",
+      "title": "命令运行太久时：取消与转后台",
       "number": 9
     },
     {
       "file": "10-shell-env.html",
-      "title": "保持一致的 Shell 环境",
+      "title": "子进程环境：能力对齐，阻塞交互关掉",
       "number": 10
     },
     {
       "file": "11-lifecycle.html",
-      "title": "管理后台进程的生命周期",
+      "title": "三道防线：管住后台与残留子进程",
       "number": 11
     },
     {
       "file": "12-recap-close.html",
-      "title": "回顾终端工具的设计",
+      "title": "回顾 terminal 工具的五项工程设计",
       "number": 12
     },
     {
       "file": "13-cta.html",
-      "title": "源码与下一步",
+      "title": "源码复现与下一课",
       "number": 13
     }
   ]

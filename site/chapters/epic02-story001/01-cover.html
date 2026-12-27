@@ -3,48 +3,63 @@
 <head>
   <meta name="viewport" content="width=1080">
   <meta charset="UTF-8">
+  <title>E02-S001 · 写文件与工具接口</title>
   <style>
-    body { background: #F4F1EA; margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif; }
-    .serif { font-family: 'Georgia', 'Songti SC', 'Noto Serif CJK SC', serif; }
-    .page { width: 1080px; height: 1440px; background: #F4F1EA; display: flex; justify-content: center; align-items: center; overflow: hidden; }
-    .doc { width: 980px; height: 1340px; padding: 60px; display: flex; flex-direction: column; box-sizing: border-box; position: relative; border: 3px solid #1A1A1A; background: #F4F1EA; }
-    .doc::after { content: ''; position: absolute; top: 12px; left: 12px; right: 12px; bottom: 12px; border: 1px solid #1A1A1A; pointer-events: none; }
-    .issue-info { display: flex; justify-content: space-between; font-size: 20px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; border-bottom: 3px solid #1A1A1A; padding-bottom: 20px; margin-bottom: 56px; color: #1A1A1A; z-index: 1; }
-    .masthead { text-align: left; margin-bottom: 44px; z-index: 1; }
-    .main-title { font-weight: 900; line-height: 1; color: #1A1A1A; margin-bottom: 28px; }
-    .title-line1 { font-size: 52px; letter-spacing: 3px; margin-bottom: 10px; }
-    .title-line2 { font-size: 82px; letter-spacing: -1px; color: #D32F2F; margin-left: -4px; line-height: 1.1; }
-    .sub-title { font-size: 28px; font-weight: bold; color: #1A1A1A; background: #EBE8E0; padding: 14px 28px; display: inline-block; border-radius: 12px; border: 3px solid #1A1A1A; box-shadow: 8px 8px 0 #1A1A1A; }
-    .hero-area { flex: 1; border: 3px solid #1A1A1A; margin-bottom: 44px; z-index: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; background: repeating-linear-gradient(45deg, #EBE8E0, #EBE8E0 2px, #F4F1EA 2px, #F4F1EA 12px); }
-    .hero-badge { background: #D32F2F; color: #FFFFFF; font-size: 34px; font-weight: bold; padding: 22px 36px; border-radius: 20px; border: 3px solid #1A1A1A; box-shadow: 12px 12px 0 #1A1A1A; transform: rotate(-5deg); text-align: center; line-height: 1.45; letter-spacing: 2px; z-index: 2; }
-    .features { display: flex; justify-content: space-between; padding: 10px 0; z-index: 1; }
-    .feature-item { font-size: 24px; font-weight: bold; color: #1A1A1A; display: flex; align-items: center; gap: 12px; white-space: nowrap; }
-    .feature-item::before { content: ''; width: 14px; height: 14px; background: #D32F2F; border-radius: 50%; border: 3px solid #1A1A1A; }
+    :root { --paper:#f4f1ea; --ink:#202622; --muted:#596057; --line:#c9cdc2; --accent:#b53830; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; }
+    .sheet { width:1080px; height:1440px; padding:50px; display:flex; flex-direction:column; overflow:hidden; }
+    .cover-frame { border:3px solid var(--ink); height:100%; padding:40px; display:flex; flex-direction:column; gap:26px; }
+    .page-header { display:flex; justify-content:space-between; align-items:center; padding-bottom:16px; border-bottom:1px solid var(--line); font-size:22px; color:var(--muted); flex-shrink:0; }
+    .page-number { color:var(--accent); font-family:ui-monospace,monospace; }
+    h1,h2,p { margin:0; }
+    .series-title { font:700 80px/1.22 Georgia,'Songti SC',serif; white-space:nowrap; letter-spacing:-2px; }
+    .series-title span { color:var(--accent); }
+    .series-description { font-size:28px; color:var(--muted); }
+    .lesson-title { font:700 49px/1.3 Georgia,'Songti SC',serif; }
+    .lesson-promise { font-size:29px; color:var(--ink); }
+    .cover-hero { flex:1; border-top:1px solid var(--line); border-bottom:1px solid var(--line); display:flex; flex-direction:column; justify-content:center; gap:24px; }
+    .two-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .tool-card { background:#fffef9; border:1px solid var(--line); padding:24px 26px; border-top:4px solid var(--accent); }
+    .tool-card code { display:block; font:700 28px/1.3 ui-monospace,monospace; color:var(--accent); margin-bottom:10px; }
+    .tool-card p { font-size:24px; line-height:1.56; color:#333; }
+    .facets { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .facet { background:#fffef9; border:1px solid var(--line); padding:18px 14px; text-align:center; }
+    .facet small { display:block; font:700 18px/1.2 ui-monospace,monospace; color:var(--accent); margin-bottom:6px; }
+    .facet strong { font-size:25px; color:var(--ink); }
+    .note { font-size:24px; line-height:1.56; color:var(--muted); }
+    .cover-tags { display:flex; justify-content:space-between; font-size:23px; color:var(--muted); }
   </style>
 </head>
 <body>
-<div class="page">
-  <div class="doc">
-    <div class="issue-info">
-      <span>Zero2Agent</span>
-      <span style="color: #D32F2F;">Epic. 02 / Story 001</span>
-    </div>
-    <div class="masthead">
-      <div class="main-title serif">
-        <div class="title-line1">如何实现</div>
-        <div class="title-line2">AGENT<br>HARNESS (05)</div>
+<article class="sheet">
+  <div class="cover-frame">
+    <header class="page-header"><span>Zero2Agent · 能改，也能执行</span><span class="page-number">E02-S001</span></header>
+    <h1 class="series-title">从零到一做 <span>Agent</span></h1>
+    <p class="series-description">亲手实现 Coding Agent · 开源实战课程</p>
+    <h2 class="lesson-title">写文件与工具接口</h2>
+    <p class="lesson-promise">跨过只读边界：实现 write_file 与 delete，理解工具接口的四要素。</p>
+    <div class="cover-hero">
+      <div class="two-grid">
+        <div class="tool-card">
+          <code>write_file(path, content)</code>
+          <p>全量写入文件，自动创建父目录，并在回执里明确区分「新建」与「覆盖」。</p>
+        </div>
+        <div class="tool-card">
+          <code>delete(paths[])</code>
+          <p>支持批量删除文件，校验工作区边界，并逐条返回每个路径的执行结果。</p>
+        </div>
       </div>
-      <div class="sub-title serif">开源的免费实战课</div>
+      <div class="facets">
+        <div class="facet"><small>01</small><strong>工具粒度</strong></div>
+        <div class="facet"><small>02</small><strong>参数格式</strong></div>
+        <div class="facet"><small>03</small><strong>能力边界</strong></div>
+        <div class="facet"><small>04</small><strong>结构化回执</strong></div>
+      </div>
+      <p class="note">写磁盘只需几行代码；真正决定 Agent 成功率的，是接口如何帮模型表达意图、观察结果。</p>
     </div>
-    <div class="hero-area">
-      <div class="hero-badge serif">第五节：write_file + delete<br>让 Agent 第一次动手改变世界</div>
-    </div>
-    <div class="features">
-      <div class="feature-item">工程实战</div>
-      <div class="feature-item">真实经验</div>
-      <div class="feature-item">开源项目</div>
-    </div>
+    <div class="cover-tags"><span>全量写入与删除</span><span>工具接口四要素</span><span>模型与 Harness 协同</span></div>
   </div>
-</div>
+</article>
 </body>
 </html>

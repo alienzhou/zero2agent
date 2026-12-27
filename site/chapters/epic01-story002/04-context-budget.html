@@ -7,92 +7,20 @@
     body { background: #F4F1EA; margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif; }
     .serif { font-family: 'Georgia', 'Songti SC', 'Noto Serif CJK SC', serif; }
     .page { width: 1080px; height: 1440px; background: #F4F1EA; display: flex; justify-content: center; align-items: center; overflow: hidden; position: relative; }
-
-    .doc {
-      width: 960px; height: 1300px; padding: 60px 80px 100px; display: flex; flex-direction: column;
-      box-sizing: border-box; position: relative; z-index: 10;
-    }
-
-    .header {
-      display: flex; justify-content: space-between; font-size: 20px; font-weight: bold;
-      letter-spacing: 2px; text-transform: uppercase; border-bottom: 1px solid #1A1A1A;
-      padding-bottom: 16px; margin-bottom: 40px; color: #666666;
-    }
+    .doc { width: 960px; height: 1300px; padding: 60px 80px 80px; display: flex; flex-direction: column; box-sizing: border-box; position: relative; z-index: 10; }
+    .header { display: flex; justify-content: space-between; font-size: 20px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; border-bottom: 1px solid #1A1A1A; padding-bottom: 16px; margin-bottom: 36px; color: #666666; }
     .page-num { color: #D32F2F; font-size: 24px; }
-
-    .title { font-size: 50px; font-weight: 900; line-height: 1.25; color: #1A1A1A; margin-bottom: 36px; letter-spacing: -0.5px; }
-
-    .content-columns {
-      column-count: 2;
-      column-gap: 52px;
-      flex: 1;
-      text-align: justify;
-    }
-
-    .paragraph {
-      font-size: 23px;
-      color: #333333;
-      line-height: 1.66;
-      margin-bottom: 24px;
-      break-inside: avoid;
-    }
-
-    .drop-cap {
-      float: left;
-      font-size: 88px;
-      line-height: 0.8;
-      padding-top: 8px;
-      padding-right: 12px;
-      color: #D32F2F;
-      font-family: 'Georgia', serif;
-      font-weight: bold;
-    }
-
-    .pull-quote {
-      font-size: 28px;
-      font-weight: bold;
-      color: #1A1A1A;
-      line-height: 1.4;
-      padding: 18px 0;
-      margin: 28px 0;
-      border-top: 2px solid #D32F2F;
-      border-bottom: 2px solid #D32F2F;
-      text-align: left;
-      break-inside: avoid;
-    }
-    .pull-quote::before, .pull-quote::after {
-      content: '"';
-      color: #D32F2F;
-      font-family: 'Georgia', serif;
-      font-size: 40px;
-      vertical-align: middle;
-      line-height: 0;
-    }
-
-    .code-snippet {
-      background: #1A1A1A;
-      color: #F4F1EA;
-      font-family: ui-monospace, SFMono-Regular, monospace;
-      padding: 16px;
-      font-size: 17px;
-      line-height: 1.45;
-      margin-bottom: 24px;
-      border-left: 4px solid #D32F2F;
-      break-inside: avoid;
-    }
-
-    .highlight {
-      color: #1A1A1A;
-      font-weight: 600;
-      background: linear-gradient(transparent 60%, rgba(211,47,47,0.15) 60%);
-    }
-
-    .summary {
-      margin-top: auto; border-top: 4px solid #1A1A1A; padding-top: 32px;
-      display: flex; gap: 24px; align-items: flex-start;
-    }
+    .title { font-size: 50px; font-weight: 900; line-height: 1.25; color: #1A1A1A; margin-bottom: 32px; letter-spacing: -0.5px; }
+    .content-columns { column-count: 2; column-gap: 52px; flex: 1; text-align: justify; }
+    .paragraph { font-size: 23px; color: #333333; line-height: 1.64; margin-bottom: 22px; break-inside: avoid; }
+    .drop-cap { float: left; font-size: 84px; line-height: 0.8; padding-top: 8px; padding-right: 12px; color: #D32F2F; font-family: 'Georgia', serif; font-weight: bold; }
+    .pull-quote { font-size: 27px; font-weight: bold; color: #1A1A1A; line-height: 1.42; padding: 16px 0; margin: 24px 0; border-top: 2px solid #D32F2F; border-bottom: 2px solid #D32F2F; text-align: left; break-inside: avoid; }
+    .pull-quote::before, .pull-quote::after { content: '"'; color: #D32F2F; font-family: 'Georgia', serif; font-size: 40px; vertical-align: middle; line-height: 0; }
+    .code-snippet { background: #1A1A1A; color: #F4F1EA; font-family: ui-monospace, SFMono-Regular, monospace; padding: 16px; font-size: 17px; line-height: 1.45; margin-bottom: 22px; border-left: 4px solid #D32F2F; break-inside: avoid; }
+    .highlight { color: #1A1A1A; font-weight: 600; background: linear-gradient(transparent 60%, rgba(211,47,47,0.15) 60%); }
+    .summary { margin-top: auto; border-top: 4px solid #1A1A1A; padding-top: 28px; display: flex; gap: 24px; align-items: flex-start; }
     .summary-mark { font-size: 48px; color: #D32F2F; line-height: 1; margin-top: -4px; }
-    .summary-text { font-size: 30px; font-weight: bold; color: #1A1A1A; letter-spacing: 1px; line-height: 1.4; }
+    .summary-text { font-size: 30px; font-weight: bold; color: #1A1A1A; letter-spacing: 0.5px; line-height: 1.4; }
   </style>
 </head>
 <body>
@@ -103,15 +31,15 @@
       <span class="page-num serif">04</span>
     </div>
 
-    <div class="title serif">给多少才够？<br>搜索里的上下文预算矛盾</div>
+    <div class="title serif">返回多少才够？<br>搜索结果里的上下文预算</div>
 
     <div class="content-columns">
       <div class="paragraph">
-        <span class="drop-cap">在</span>定义 <code>grep_search</code> 的输出时，你会遇到了 Agent 工程中最常见的困境之一：<span class="highlight">信息丰度与上下文占用的冲突</span>。如果工具只返回干瘪的文件名，Agent 无法判断该不该读；如果顺手返回大段上下文代码，搜索就会占用大量窗口。
+        <span class="drop-cap">设</span>计 <code>grep_search</code> 的输出格式时，马上会遇到一对矛盾：<span class="highlight">信息完整度与上下文窗口占用</span>。如果只返回文件名，模型看不出哪一处才是目标；如果把每处命中的前后几十行都塞回来，一次宽泛搜索就会占满窗口。
       </div>
 
       <div class="paragraph">
-        在这当前基础版的迭代中，我做了一个最简化版的处理：默认不给上下文，可选 <code>context</code> 参数，并强制设定 100 条硬性截断。其输出契约本质上是一份“坐标简报”：
+        因此本课采用「坐标简报」契约：默认只返回文件路径、行号与匹配当行，允许按需传入 <code>context</code> 查看前后行，并对单次结果做 100 条硬性截断：
       </div>
 
       <div class="code-snippet">
@@ -123,25 +51,25 @@
       </div>
 
       <div class="pull-quote serif">
-        搜索准确性会程度影响 <br>效果、速度与成本。
+        搜索返回得越克制，留给后续精读与推理的窗口就越充裕。
       </div>
 
       <div class="paragraph">
-        虽然能 work，但这绝非终点。在生产级框架中，这个矛盾会演化出一系列极其复杂的动态策略课题：
+        在此基础上，更复杂的工程系统还会继续追问三个问题：
         <br><br>
-        1. 能否根据当前剩余的上下文预算，动态决定截断长度？<br>
-        2. 当命中极少时，是否该自动下发更厚的单条信息？<br>
-        3. 能否在返回给主循环前，先筛掉测试代码或其他无关的噪音？
+        1. 能否按当前剩余的上下文预算动态调整截断长度？<br>
+        2. 当只命中两三处时，是否自动附带更多上下文行？<br>
+        3. 能否先把测试快照、构建产物等低价值命中排到后面？
       </div>
 
       <div class="paragraph">
-        同样的 Token 预算，是用来换取“更多的候选文件”，还是换取“更深的单条阅读”？这些都是我们在后续「Epic 4：上下文与健壮性管理」中，会尝试去一起深入的。
+        同样的 Token 预算，究竟该换取「更广的候选列表」，还是「更深的单处上下文」？我们会在后续 E03 与 E04 的上下文预算和大结果回读课程里继续落地。
       </div>
     </div>
 
     <div class="summary">
       <div class="summary-mark serif">"</div>
-      <div class="summary-text serif">工具契约的设计，本质是在分配有限的推理预算。</div>
+      <div class="summary-text serif">设计工具输出格式，本质是在替模型分配上下文预算。</div>
     </div>
   </div>
 </div>

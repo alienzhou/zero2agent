@@ -13,8 +13,8 @@
     .band-items { display: flex; flex: 1; }
     .band-item { flex: 1; padding: 24px 22px; border-right: 1px dashed #CCCCCC; display: flex; flex-direction: column; justify-content: center; }
     .band-item:last-child { border-right: none; }
-    .item-title { font-size: 34px; font-weight: 700; color: #1A1A1A; margin-bottom: 10px; }
-    .item-desc { font-size: 30px; color: #4A4A4A; line-height: 1.45; }
+    .item-title { font-size: 33px; font-weight: 700; color: #1A1A1A; margin-bottom: 10px; }
+    .item-desc { font-size: 28px; color: #4A4A4A; line-height: 1.48; }
   </style>
 </head>
 <body>
@@ -24,8 +24,8 @@
       <span class="serif">Zero2Agent • 总览</span>
       <span class="page-num serif">05</span>
     </div>
-    <div class="title serif">今天的结构：System vs User</div>
-    <div class="subtitle">演化终点：两大分块，职责边界清晰</div>
+    <div class="title serif">第一道分界：System vs User</div>
+    <div class="subtitle">按「整段会话是否变化」把输入分成两大块</div>
     <div class="content bands">
       <div class="band">
         <div class="band-head">
@@ -33,26 +33,26 @@
           <div class="band-title mono">System Prompt</div>
         </div>
         <div class="band-items">
-          <div class="band-item"><div class="item-title">稳定约束</div><div class="item-desc">身份、规则、工具使用策略</div></div>
-          <div class="band-item"><div class="item-title">跨轮不变</div><div class="item-desc">通常每 session 构建一次</div></div>
-          <div class="band-item"><div class="item-title">利于缓存</div><div class="item-desc">静态前缀，适合 prompt cache</div></div>
+          <div class="band-item"><div class="item-title">稳定法则</div><div class="item-desc">角色定位、安全边界、工具使用原则</div></div>
+          <div class="band-item"><div class="item-title">跨轮不变</div><div class="item-desc">会话启动时构建，不在轮次中途拼接变量</div></div>
+          <div class="band-item"><div class="item-title">命中缓存</div><div class="item-desc">作为固定请求前缀，持续复用 Prompt Cache</div></div>
         </div>
       </div>
       <div class="band">
         <div class="band-head">
           <div class="band-tag mono">BLOCK B</div>
-          <div class="band-title mono">User Prompt</div>
+          <div class="band-title mono">User Message</div>
         </div>
         <div class="band-items">
-          <div class="band-item"><div class="item-title">动态任务</div><div class="item-desc">本轮用户指令 + 附加上下文</div></div>
-          <div class="band-item"><div class="item-title">每轮刷新</div><div class="item-desc">文件、选中代码、AGENTS.md 等</div></div>
-          <div class="band-item"><div class="item-title">XML 包装</div><div class="item-desc">runtime_context + user_task 分层</div></div>
+          <div class="band-item"><div class="item-title">本轮目标</div><div class="item-desc">用户当前输入的具体问题或修改指令</div></div>
+          <div class="band-item"><div class="item-title">按轮刷新</div><div class="item-desc">当前工作目录、打开文件、项目约定等</div></div>
+          <div class="band-item"><div class="item-title">标签分块</div><div class="item-desc">用 <code>&lt;runtime_context&gt;</code> 与 <code>&lt;user_task&gt;</code> 隔开</div></div>
         </div>
       </div>
     </div>
     <div class="summary">
       <div class="summary-mark serif">"</div>
-      <div class="summary-text serif">System 管「你是谁、怎么干活」，User 管「这次干什么」</div>
+      <div class="summary-text serif">System 管「你是谁、按什么原则做事」，User 管「这一轮在什么环境下做什么」。</div>
     </div>
   </div>
 </div>

@@ -5,31 +5,31 @@
       "id": "epic01",
       "number": 1,
       "title": "能看，也能查",
-      "description": "跑通最小循环，再让 Agent 找到需要的代码。"
+      "description": "先跑通「思考 → 行动 → 观察」的最小只读闭环，再让 Agent 学会先搜坐标、后读细节，并把信息放进合适的上下文通道。"
     },
     {
       "id": "epic02",
       "number": 2,
       "title": "能改，也能执行",
-      "description": "从只读走向行动：修改文件、执行命令、交接终端。"
+      "description": "跨过只读边界，让 Agent 动手写入文件、做唯一匹配的局部替换、运行终端命令，并在需要人工介入时通过 PTY 交接键盘。"
     },
     {
       "id": "epic03",
       "number": 3,
       "title": "从循环到产品",
-      "description": "接上多轮对话、上下文压缩、执行权限与可操作的 TUI。"
+      "description": "把单次脚本升级为可用的产品：接上多轮会话与分级压缩、执行前三态权限门、可观察可控制的 TUI、跨进程落盘恢复、只读诊断日志与文件回退。"
     },
     {
       "id": "epic04",
       "number": 4,
       "title": "失败后继续，长任务保持可靠",
-      "description": "用失败恢复、运行预算与上下文工程处理更长的任务。"
+      "description": "面对网络故障、超大输出、多轮摘要失真与进程中断，用有限重试、按需字节回读、原始历史溯源与逐工具进度保存守住长任务可靠性。"
     },
     {
       "id": "epic05",
       "number": 5,
       "title": "让 Agent 理解项目并接入扩展",
-      "description": "项目指令、Skills、MCP 与 Hooks 复用现有的权限、预算和恢复机制。"
+      "description": "按目录加载 AGENTS.md 项目约定、分三层按需披露 Skills、接入本地 stdio MCP 工具，并用同步 Hooks 把硬性检查焊进执行链。"
     }
   ],
   "chapters": [
@@ -37,133 +37,133 @@
       "id": "epic01-story001",
       "epic": "epic01",
       "title": "最小 Agent 循环",
-      "description": "先跑通观察、思考与工具调用，理解 Agent Harness 的最小闭环。",
+      "description": "告别一问一答的开环聊天：用 while 循环与只读工具跑通「思考 → 行动 → 观察」的最小 ReAct 闭环。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/main/specs/E01-read-and-search/S001-react-basic"
     },
     {
       "id": "epic01-story002",
       "epic": "epic01",
       "title": "内容搜索与上下文预算",
-      "description": "把 grep_search 接进循环，理解搜索结果、上下文预算与工程选型。",
+      "description": "把 grep_search 接进循环，建立「先搜坐标、再读文件」的工作流，并理解工具输出如何分配有限的上下文预算。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/main/specs/E01-read-and-search/S002-content-search"
     },
     {
       "id": "epic01-story003",
       "epic": "epic01",
       "title": "文件查找与工程验证",
-      "description": "实现 find_files，通过 Benchmark 和分层 Debug 做出工程判断。",
+      "description": "实现按路径模式找文件的 find_files，并用实测 Benchmark 做技术选型、用动态日志做分层 Debug。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/main/specs/E01-read-and-search/S003-file-search"
     },
     {
       "id": "epic01-story004",
       "epic": "epic01",
       "title": "组织 Prompt 与上下文",
-      "description": "把 System Prompt、用户输入和工具反馈放到各自合适的位置。",
+      "description": "拆解主流 Coding Agent 的 Prompt 演进：静态策略放 System 吃缓存，动态环境与本轮任务放 User 按需注入。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/main/specs/E01-read-and-search/S004-prompt-structure"
     },
     {
       "id": "epic02-story001",
       "epic": "epic02",
       "title": "写文件与工具接口",
-      "description": "实现写入和删除，理解工具接口怎样影响模型的行动与观测。",
+      "description": "实现 write_file 与 delete，从工具粒度、参数格式、能力边界和回执四要素理解工具接口如何决定模型成功率。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/main/specs/E02-act-and-execute/S001-write-file"
     },
     {
       "id": "epic02-story002",
       "epic": "epic02",
       "title": "精确修改文件",
-      "description": "用唯一匹配、明确回执和边界检查，让修改只落在该改的地方。",
+      "description": "实现 replace_in_file：用「0 处报错、1 处落盘、多处退回补上下文」的唯一匹配铁律，让局部修改只落在该改的位置。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/main/specs/E02-act-and-execute/S002-replace-in-file"
     },
     {
       "id": "epic02-story003",
       "epic": "epic02",
       "title": "执行命令与进程管理",
-      "description": "为终端执行设计返回值、超时、长输出和后台进程生命周期。",
+      "description": "实现 terminal 工具，系统解决外部进程的不确定性：结构化回执、超长输出落盘、长命令转后台、Shell 环境对齐与进程收尾。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/main/specs/E02-act-and-execute/S003-terminal"
     },
     {
       "id": "epic02-story004",
       "epic": "epic02",
       "title": "把终端交给人",
-      "description": "通过 PTY 接通人工操作，再把输入和执行状态交回 Agent。",
+      "description": "遇到需要人交互的命令时，通过 PTY 把键盘和屏幕临时交还给你，操作结束后再先清场、后恢复 Agent 对话。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/main/specs/E02-act-and-execute/S004-interactive-commands"
     },
     {
       "id": "epic03-story001",
       "epic": "epic03",
       "title": "多轮会话与上下文压缩",
-      "description": "让 Agent 接着聊，并用请求预算、自动压缩与 /compact 控制上下文。",
+      "description": "区分完整原始历史与按预算裁剪的工作上下文，用三档水位、工具结果缩短、后台摘要与 /compact 让长对话持续推进。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/main/specs/E03-product-foundations/S001-multi-turn"
     },
     {
       "id": "epic03-story002",
       "epic": "epic03",
       "title": "执行权限与 Approval",
-      "description": "在执行之前接入三态权限判断，明确一次授权的对象、范围与有效期。",
+      "description": "把权限判断拦在 execute 之前，按 deny → ask → allow 评估调用，并让每次批准绑定唯一请求 ID 与执行前真实路径重查。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/main/specs/E03-product-foundations/S002-permissions"
     },
     {
       "id": "epic03-story003",
       "epic": "epic03",
       "title": "运行状态与 TUI",
-      "description": "用结构化事件、审批焦点和取消收尾，做出可编辑、可查看、可控制的终端界面。",
+      "description": "分离向上的状态事件流与向下的控制通道，管住键盘焦点所有权、草稿保留与取消收尾，让终端界面看得见也控得住。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E03-S003-runtime-tui/specs/E03-product-foundations/S003-runtime-tui"
     },
     {
       "id": "epic03-story004",
       "epic": "epic03",
       "title": "会话落盘与恢复",
-      "description": "保存完整历史与已采用摘要，浏览、恢复并继续会话；正确处理未结算操作、保存失败与并发冲突。",
+      "description": "每轮对话执行前先写 pending、结算后再做原子发布，校验消息配对与工作目录，让程序关闭重启后还能接着聊。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E03-S004-session-persistence/specs/E03-product-foundations/S004-session-persistence"
     },
     {
       "id": "epic03-story005",
       "epic": "epic03",
       "title": "运行日志与问题追查",
-      "description": "把真实请求、工具与后台结果串起来，用只读日志定位失败；明确隐私、写入失败和崩溃边界。",
+      "description": "用组合 ID 串起进程、操作、请求与工具结果，按白名单只采集运行元信息，在只读视图里快速定位故障。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E03-S005-runtime-logging/specs/E03-product-foundations/S005-runtime-logging"
     },
     {
       "id": "epic03-story006",
       "epic": "epic03",
       "title": "文件 Checkpoint 与回退",
-      "description": "用内容分块、压缩去重和有界存储保护文件修改，预览冲突后回退，并正确处理未结算状态。",
+      "description": "在受控文件写入前用内容定义分块（CDC）与哈希去重保存快照，回退前比对 before / after / live 三方状态，防止覆盖人工修改。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E03-S006-file-checkpoints-18p/specs/E03-product-foundations/S006-file-checkpoints"
     },
     {
       "id": "epic04-story001",
       "epic": "epic04",
       "title": "失败恢复与运行预算",
-      "description": "有限重试模型请求，让工具修正重新授权，并按运行预算停止；保留已完成效果与实际证据。",
+      "description": "分清传输故障、工具参数报错与整轮预算耗尽：由 Harness 统一掌控有限退避重试，绝不因重发请求而重放已产生的文件副作用。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E04-S001-failure-recovery/specs/E04-reliability-and-context/S001-failure-recovery"
     },
     {
       "id": "epic04-story002",
       "epic": "epic04",
       "title": "大工具结果按需读取",
-      "description": "复用已有落盘，用受控引用和有限字节读取取回证据；检查来源权限、校验、容量与重启后的生命周期。",
+      "description": "超过 20 KiB 的工具输出先落盘封存、只把短引用放进对话，再由 read_tool_result 按 UTF-8 安全字节边界分页回读。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E04-S002-result-references/specs/E04-reliability-and-context/S002-result-references"
     },
     {
       "id": "epic04-story003",
       "epic": "epic04",
       "title": "摘要质量与事实保留",
-      "description": "原史来源、按需回查、显式产物校验与有界读取纠错。通过图解与可运行跟练理解机制，完整实验结果、失败和成本见验收文档。",
+      "description": "为压缩后的交接摘要附上宿主来源索引与 read_history 原话回查，防止被用户纠正的旧值复活，并在结束前校验实际产物。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E04-S003-summary-quality/specs/E04-reliability-and-context/S003-summary-quality"
     },
     {
       "id": "epic04-story004",
       "epic": "epic04",
       "title": "中断后的安全续跑",
-      "description": "逐工具保存执行进度，核对未知效果，在当前权限下明确继续。",
+      "description": "把持久化推进到每个工具调用前后，严格区分「已结算、未执行、效果未知」三种状态，先核对现场再在当前权限下续跑。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E04-S004-safe-resume/specs/E04-reliability-and-context/S004-safe-resume"
     },
     {
       "id": "epic05-story001",
       "epic": "epic05",
       "title": "项目指令与 AGENTS.md",
-      "description": "沿目录加载开放格式的项目约定，在副作用前补齐规则，核对来源、版本与当前权限。",
+      "description": "按目标文件的目录祖先链按需加载 AGENTS.md，首次进入新目录先停下补齐约定再重规划，且项目文档绝不能越权放行工具。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E05-S001-project-instructions-concise-review/specs/E05-extensibility/S001-project-instructions"
     },
     {
@@ -171,7 +171,7 @@
       "epic": "epic05",
       "code": "E05-S002",
       "title": "Skills 的发现与按需加载",
-      "description": "先看技能摘要，选中后读步骤，需要时再取参考文件。沿用当前权限，观察目录、正文、资源的分层加载与真实文件效果。",
+      "description": "用「目录摘要 → 选中正文 → 按需资源」三层披露控制上下文开销，保证加载技能先于业务写入、且脚本执行仍过权限关。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E05-S002-skills-loading/specs/E05-extensibility/S002-skills"
     },
     {
@@ -179,7 +179,7 @@
       "epic": "epic05",
       "code": "E05-S003",
       "title": "MCP 工具接入",
-      "description": "显式启用本地 stdio 服务，校验并授权外部工具，保留长结果来源，在未知效果后停止并核对。",
+      "description": "显式启用本地 stdio MCP 服务，隔离服务启动许可与每次工具调用授权，复用长结果按需回读，并在断线结果未知时安全停机。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/E05-S003-mcp-tools/specs/E05-extensibility/S003-mcp"
     },
     {
@@ -187,7 +187,7 @@
       "epic": "epic05",
       "code": "E05-S004",
       "title": "Hooks 与扩展验收",
-      "description": "将必要检查接入执行链，分别保存工具和检查事实，完成四种扩展的组合验收。",
+      "description": "在 beforeTool、afterTool、beforeComplete 三处接入绑定代码版本的同步检查，分离工具账本与检查账本，完成四类扩展组合验收。",
       "sourceURL": "https://github.com/alienzhou/zero2agent/tree/codex/e05-s004-hooks/specs/E05-extensibility/S004-hooks"
     }
   ]

@@ -14,11 +14,15 @@ function decodeEntities(text) {
 function paragraphsFromHTML(html) {
   const body = html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1] || html;
   const text = body.replace(/<!--[\s\S]*?-->/g, '')
-    .replace(/<(style|script|defs)\b[^>]*>[\s\S]*?<\/\1>/gi, '')
+    .replace(/<(style|script|defs|title)\b[^>]*>[\s\S]*?<\/\1>/gi, '')
     .replace(/<br\b[^>]*>/gi, '\n')
     .replace(/<\/(?:div|p|h[1-6]|li|pre|section|article|text|header|footer|tr|figcaption)>/gi, '\n')
+    .replace(/<\/(?:span|td|th|small|b|strong|code|em)>/gi, ' ')
     .replace(/<[^>]+>/g, '');
-  return decodeEntities(text).split('\n').map(line => line.replace(/[ \t]+/g, ' ').trim()).filter(Boolean);
+  return decodeEntities(text)
+    .split('\n')
+    .map(line => line.replace(/[ \t]+/g, ' ').trim())
+    .filter(line => Boolean(line) && !/^["“”'‘’]+$/.test(line));
 }
 const chapters = [];
 for (const [index, {id, title, description, sourceURL, epic}] of definitions.entries()) {

@@ -5,7 +5,7 @@
   "pages": [
     {
       "file": "01-cover.html",
-      "title": "给 Agent 接上内容搜索",
+      "title": "内容搜索与上下文预算",
       "number": 1
     },
     {
@@ -15,22 +15,22 @@
     },
     {
       "file": "03-tool-design.html",
-      "title": "怎样设计 Agent 工具",
+      "title": "设计 Agent 工具先想什么",
       "number": 3
     },
     {
       "file": "04-context-budget.html",
-      "title": "搜索里的上下文预算",
+      "title": "搜索结果里的上下文预算",
       "number": 4
     },
     {
       "file": "05-tech-selection.html",
-      "title": "Grep 的技术选型",
+      "title": "Grep 底层引擎三种方案对比",
       "number": 5
     },
     {
       "file": "06-product-insights.html",
-      "title": "从搜索工具看产品设计",
+      "title": "为什么 Agent 高频调用 Grep",
       "number": 6
     },
     {
@@ -40,52 +40,52 @@
     },
     {
       "file": "08-why-no-rag.html",
-      "title": "Grep 与 Codebase RAG",
+      "title": "为什么不单靠 RAG 搜代码",
       "number": 8
     },
     {
       "file": "09-cursor-part1.html",
-      "title": "Cursor Grep：Trigram 的限制",
+      "title": "Cursor Grep：固定 Trigram 的瓶颈",
       "number": 9
     },
     {
       "file": "10-cursor-part2.html",
-      "title": "Cursor Grep：Sparse N-grams",
+      "title": "Cursor Grep：稀疏变长切片 Sparse N-grams",
       "number": 10
     },
     {
       "file": "11-cursor-part3.html",
-      "title": "Cursor Grep：绝对本地化",
+      "title": "Cursor Grep：为什么正则索引留在本地",
       "number": 11
     },
     {
       "file": "12-agentic-search.html",
-      "title": "用架构隔离搜索污染",
+      "title": "用子 Agent 隔离搜索噪音",
       "number": 12
     },
     {
       "file": "13-swe-grep.html",
-      "title": "SWE-Grep 与专职搜索模型",
+      "title": "专职搜索小模型：并发探测与高查准率",
       "number": 13
     },
     {
       "file": "14-ast-grep-concept.html",
-      "title": "用 AST 检索代码",
+      "title": "AST + Grep：按语法结构检索代码",
       "number": 14
     },
     {
       "file": "15-ast-grep-demo.html",
-      "title": "AST Grep 的使用示例",
+      "title": "纯文本正则 vs AST 模式对比",
       "number": 15
     },
     {
       "file": "16-open-questions.html",
-      "title": "三个开放的工程问题",
+      "title": "留给工程实践的三个问题",
       "number": 16
     },
     {
       "file": "17-cta.html",
-      "title": "源码与下一步",
+      "title": "源码复现与下一课",
       "number": 17
     }
   ]

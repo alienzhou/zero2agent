@@ -64,7 +64,7 @@
     },
     {
       "file": "07-save-twice.html",
-      "title": "一轮对话，为什么要保存两次？",
+      "title": "一轮对话，为什么要分两次落盘？",
       "number": 7,
       "sources": [
         "S04",
@@ -73,7 +73,7 @@
     },
     {
       "file": "08-publish.html",
-      "title": "先写完字节，再让读取者看见文件",
+      "title": "先把 JSON 完整刷盘，再让读取者看见新版本号",
       "number": 8,
       "sources": [
         "S03"

@@ -1,8 +1,8 @@
 {
-  "title": "Zero2Agent · E02-S004 人工交互终端",
+  "title": "把终端交给人",
   "date": "2026-09-30",
   "draft": false,
-  "publicationStatus": "unpublished",
+  "publicationStatus": "published",
   "candidate": "b200c9fc9390be59ec52f2e48fa8e8bf9fa7c770",
   "width": 1080,
   "height": 1440,
@@ -10,7 +10,7 @@
   "pages": [
     {
       "file": "01-cover.html",
-      "title": "Agent 会跑命令，我来接着操作",
+      "title": "把终端交给人 · PTY 交互接管",
       "number": 1,
       "sources": [
         "C01",
@@ -21,7 +21,7 @@
     },
     {
       "file": "02-why-human.html",
-      "title": "先试一下：让 Agent 等我操作",
+      "title": "先看效果：让 Agent 停下来等我操作",
       "number": 2,
       "sources": [
         "C02",
@@ -33,7 +33,7 @@
     },
     {
       "file": "03-core-principle.html",
-      "title": "追踪一次按键：42 是怎么回来的？",
+      "title": "追踪一次按键：42 是怎么回来的",
       "number": 3,
       "sources": [
         "C03",
@@ -43,7 +43,7 @@
     },
     {
       "file": "04-why-pty.html",
-      "title": "都有 stdin，为什么还需要 PTY？",
+      "title": "普通管道也有 stdin，为什么还需要 PTY",
       "number": 4,
       "sources": [
         "C04",
@@ -53,7 +53,7 @@
     },
     {
       "file": "05-confirmation.html",
-      "title": "按下 y 之后，才真正把键盘交过去",
+      "title": "按下 y 确认之后，才真正把键盘交过去",
       "number": 5,
       "sources": [
         "C06",
@@ -62,7 +62,7 @@
     },
     {
       "file": "06-entry-points.html",
-      "title": "接通输入和输出，代码里是哪两条线？",
+      "title": "接通键盘与屏幕，代码里是哪两条转发线",
       "number": 6,
       "sources": [
         "C01",
@@ -73,7 +73,7 @@
     },
     {
       "file": "07-output-boundary.html",
-      "title": "我刚输入的内容，模型能看到吗？",
+      "title": "你在终端里敲的内容，模型能看到吗",
       "number": 7,
       "sources": [
         "C08",
@@ -84,7 +84,7 @@
     },
     {
       "file": "08-control-keys.html",
-      "title": "按 Ctrl-C，为什么不一定回到 Agent？",
+      "title": "按 Ctrl-C，为什么不一定回到 Agent",
       "number": 8,
       "sources": [
         "C10",
@@ -94,7 +94,7 @@
     },
     {
       "file": "09-return-input.html",
-      "title": "程序退出了，下一句话发给谁？",
+      "title": "子程序刚退出的瞬间，多敲的按键会发给谁",
       "number": 9,
       "sources": [
         "C11"
@@ -102,7 +102,7 @@
     },
     {
       "file": "10-process-ownership.html",
-      "title": "原命令退出了，子进程也一定结束了吗？",
+      "title": "顶层命令退出了，它派生的子进程也结束了吗",
       "number": 10,
       "sources": [
         "C12"
@@ -110,7 +110,7 @@
     },
     {
       "file": "11-verification.html",
-      "title": "怎么知道接好了？别只试一句 Hello",
+      "title": "怎样验证 PTY 真的接通了？别只试一句 echo hello",
       "number": 11,
       "sources": [
         "C05",
@@ -122,7 +122,7 @@
     },
     {
       "file": "12-practice.html",
-      "title": "现在自己试：计算一段，翻几页文档",
+      "title": "亲手跟练：算一次表达式，翻几页文档",
       "number": 12,
       "sources": [
         "C07",
@@ -133,7 +133,7 @@
     },
     {
       "file": "13-close.html",
-      "title": "再看开头那次操作：我们给 Agent 加了什么？",
+      "title": "回看开头那次操作：我们给 Agent 补齐了什么",
       "number": 13,
       "sources": [
         "C01",

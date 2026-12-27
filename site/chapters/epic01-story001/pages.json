@@ -2,6 +2,7 @@
   "title": "最小 Agent 循环",
   "width": 1080,
   "height": 1440,
+  "maxImages": 18,
   "pages": [
     {
       "file": "01-cover.html",
@@ -10,37 +11,37 @@
     },
     {
       "file": "02-learning-gap.html",
-      "title": "这门课有什么不一样",
+      "title": "普通问答在猜，Agent 会先看",
       "number": 2
     },
     {
       "file": "03-roadmap.html",
-      "title": "完整学习路线",
+      "title": "五个阶段，每次只补一层能力",
       "number": 3
     },
     {
       "file": "04-react-loop.html",
-      "title": "让 Agent 跑起核心循环",
+      "title": "把一次回答，改成可继续的循环",
       "number": 4
     },
     {
       "file": "05-minimal-loop.html",
-      "title": "先做一个只读闭环",
+      "title": "第一课为什么只给两个只读工具",
       "number": 5
     },
     {
       "file": "06-deep-dive.html",
-      "title": "理解 ReAct 与 Tool Use",
+      "title": "工具调用怎样回到循环里",
       "number": 6
     },
     {
       "file": "07-learning-depth.html",
-      "title": "选择你的学习深度",
+      "title": "按你想掌握的程度来学",
       "number": 7
     },
     {
       "file": "08-cta.html",
-      "title": "源码与下一步",
+      "title": "从源码开始，接着学搜索",
       "number": 8
     }
   ]

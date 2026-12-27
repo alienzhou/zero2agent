@@ -16,13 +16,13 @@
       <span class="serif">Zero2Agent • 承上启下</span>
       <span class="page-num serif">02</span>
     </div>
-    <div class="title serif">上一课<br>Agent 有什么工具</div>
-    <div class="subtitle">能读文件，也能改文件</div>
+    <div class="title serif">能读也能改之后，<br>还缺哪一步？</div>
+    <div class="subtitle">前 7 个工具都只操作静态文件，还没法验证代码能不能跑通</div>
     <div class="content prose">
-      <p class="lead">这一课之前，我们给 Agent 做了 7 个工具。<em>它们都只操作工作区里的文件</em>。</p>
-      <p class="p">Epic 1：读文件、列目录、搜内容、搜文件名。Agent 能看项目，但不能改文件。</p>
-      <p class="p">Epic 2 前两课：写文件、删文件、改文件里的一小段。到这里，Agent 能读也能改。</p>
-      <div class="callout">还缺一件事：改完代码，它<b>不能自己跑 <span class="code">npm test</span></b>，不知道测试有没有过。</div>
+      <p class="lead">到上一课为止，我们给 Agent 装上了 7 个工具，但<em>它们全部局限在静态文件读写上</em>。</p>
+      <p class="p">Epic 1 的 4 个工具（<code>read_file</code>、<code>list_directory</code>、<code>grep_search</code>、<code>find_files</code>）让 Agent 看清代码结构与内容。</p>
+      <p class="p">Epic 2 前两课的 3 个工具（<code>write_file</code>、<code>delete</code>、<code>replace_in_file</code>）让 Agent 把修改写回磁盘。</p>
+      <div class="callout">但改完代码如果不运行 <b><span class="code">pnpm test</span> 或 <span class="code">tsc</span></b>，Agent 就始终处于「盲写」状态——它不知道自己的修改能不能通过编译和测试。</div>
     </div>
   </div>
 </div>

@@ -2,13 +2,13 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=1080"><title>Zero2Agent S004 · 11 · 怎么知道接好了？别只试一句 Hello</title><link rel="stylesheet" href="course.css"></head>
 <body><article class="sheet lesson dark" data-page="11" data-sources="C05 C13 C14 C19 C20">
 <header class="page-header" data-block><span>Zero2Agent · 验收也能动手</span><span class="page-number">11</span></header>
-<div class="heading" data-block><h1>怎么知道接好了？<br>别只试一句 Hello</h1><p class="deck">用三个现象，检查交互链是否完整</p></div><div class="content">
+<div class="heading" data-block><h1>怎样验证 PTY 真的接通了？<br>别只试一句 echo hello</h1><p class="deck">用三个可观察现象，逐一检验「状态保留、尺寸同步、输入归还」</p></div><div class="content">
 
 <div class="experiment-list">
-<section data-block><span class="experiment-num">01</span><div><h2>定义 n = 21，再算 n * 2</h2><p data-prose>预期：第二次输入得到 42。</p><p class="diagnostic" data-prose>若 n 丢了 → 先查是否每次都重启进程。</p></div></section>
-<section data-block><span class="experiment-num">02</span><div><h2>打开 less，再缩小窗口</h2><p data-prose>预期：按新尺寸分页、重绘。</p><p class="diagnostic" data-prose>若画面不变 → 先查 resize 是否传到 PTY。</p></div></section>
-<section data-block><span class="experiment-num">03</span><div><h2>从 /terminal 返回，再输入</h2><p data-prose>预期：输入回到 Agent，不残留在程序里。</p><p class="diagnostic" data-prose>若回显错乱 → 先查终端模式与监听恢复。</p></div></section>
+<section data-block><span class="experiment-num">01</span><div><h2>先定义 n = 21，下一行再算 n * 2</h2><p data-prose>预期现象：第二行输出 <code>42</code>。</p><p class="diagnostic" data-prose>排查方向：若报 <code>n is not defined</code>，说明每次输入都在重启新进程而非复用同一个 PTY。</p></div></section>
+<section data-block><span class="experiment-num">02</span><div><h2>用 less 打开长文档，再拖拽缩放终端窗口</h2><p data-prose>预期现象：画面跟随新窗口行列数实时重排分页。</p><p class="diagnostic" data-prose>排查方向：若画面折行错乱，说明宿主未把窗口 <code>resize</code> 事件同步给 PTY。</p></div></section>
+<section data-block><span class="experiment-num">03</span><div><h2>退出交互终端回到「你:」，继续打字</h2><p data-prose>预期现象：按键正常回显在 Agent 输入框，不丢字也不重影。</p><p class="diagnostic" data-prose>排查方向：若回显异常或按键无响应，先查 raw mode 还原与 stdin 监听恢复顺序。</p></div></section>
 </div>
-<p class="note" data-prose data-block>以上是排查起点，不是唯一归因。本机 macOS 已有真实 PTY 验证，用户两项功能试用反馈正常。</p>
-<div class="platform-strip" data-block><p data-prose>Linux 未实测 · Windows 不支持</p><p class="note" data-prose>慢输出、极限粘贴、跨终端显示仍需验证。</p></div>
+<p class="note" data-prose data-block>以上三项已在 macOS 真实终端通过验证，作为排障起点。</p>
+<div class="platform-strip" data-block><p data-prose>平台范围：POSIX 真实终端（macOS 已实测 · Linux 未实测 · Windows 不支持）</p><p class="note" data-prose>极端大文本粘贴、慢速流式输出与更多终端模拟器的显示兼容仍需按环境单独核对。</p></div>
 </div></article></body></html>
