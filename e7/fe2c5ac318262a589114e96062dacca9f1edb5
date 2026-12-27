@@ -1,0 +1,590 @@
+.authoring/site/chapters/epic03-story002/author.cjs
+  h_afc6b161d429e0 29,35-36,38,46,48,55-56,58,69,71,80,82,87,89,94,96,102
+.authoring/site/chapters/epic03-story003/author.cjs
+  h_afc6b161d429e0 29,33,35,41,43,49,51,56-57,59,66-68,70,80,82,84,88-107,110,113-114,116,120,122-124,126,130-131,133,136-137,139-141,143,146,148,150-151,153-154,156,158-161,163-164,166-167,169-170,172-173
+.authoring/site/chapters/epic03-story004/author.cjs
+  h_afc6b161d429e0 63,67,69,75
+.authoring/site/chapters/epic03-story005/author.cjs
+  h_afc6b161d429e0 154,157-159
+.authoring/site/chapters/epic03-story006/author.cjs
+  h_afc6b161d429e0 23-24,26-29,31-33,35-37,39,41-42,44,46,48-49,51,53-56,58,61-62,64-67,69-70,72-74,76-79,81,83-98,100-117
+.authoring/site/chapters/epic04-story001/author.cjs
+  h_afc6b161d429e0 27-28,31,34-41,43-44,46,48-50,52-54,56,58,60-62,64-65,94-95,97-99,101,103,108-110,112,114,116-127,130-139,141-142
+.authoring/site/chapters/epic04-story002/author.cjs
+  h_afc6b161d429e0 36,38-39,41-44,46,49,51-52,54-59,61-62,65-68,77-82,84-85,87-88,90-93,95-97,99-101,103-108
+.authoring/site/chapters/epic04-story003/author.cjs
+  h_afc6b161d429e0 35,38,40-41,43-44,46-47,49-52,54-60,62,65-67,69-70,72-74,76-77,79-81,83-85,87,89-90,92-96,98-99,101-102,104-105,107-111,113-118
+.authoring/site/chapters/epic04-story004/author.cjs
+  h_afc6b161d429e0 26-72,74-75
+.authoring/site/chapters/epic05-story001/author.cjs
+  h_afc6b161d429e0 24-28,35-36,38-40,42-52
+.authoring/site/chapters/epic05-story002/author.cjs
+  h_afc6b161d429e0 28-29,31,33,39,41-44,46-48,50,52-56,58,60-61,63-68,70-77
+.authoring/site/chapters/epic05-story003/author.cjs
+  h_afc6b161d429e0 31-33,35,37-38,40-47,49,51-53,55-56,58-60,62-67,69,71-77
+.authoring/site/chapters/epic05-story004/author.cjs
+  h_afc6b161d429e0 32-34,36,38-40,42,44-47,49-54,56-61,63-65,67-71,73-76
+.authoring/site/course.json
+  h_afc6b161d429e0 8,14,20,26,32,40,47,54,61,68,75,82,89,96,103,110,117,124,131,138,145,152,159,166,174,182,190
+scripts/build-site-catalog.mjs
+  h_afc6b161d429e0 17,20,22-25
+site/assets/book.css
+  h_afc6b161d429e0 50-53,135-138
+site/assets/book.js
+  h_afc6b161d429e0 36,56,66-67
+site/chapters/epic01-story001/01-cover.html
+  h_afc6b161d429e0 1-13,15-16
+site/chapters/epic01-story001/02-learning-gap.html
+  h_afc6b161d429e0 1-10,12-13
+site/chapters/epic01-story001/03-roadmap.html
+  h_afc6b161d429e0 1-12,14-15
+site/chapters/epic01-story001/04-react-loop.html
+  h_afc6b161d429e0 1-13,15-20
+site/chapters/epic01-story001/05-minimal-loop.html
+  h_afc6b161d429e0 1-11,13-16
+site/chapters/epic01-story001/06-deep-dive.html
+  h_afc6b161d429e0 1-12,14-15
+site/chapters/epic01-story001/07-learning-depth.html
+  h_afc6b161d429e0 1-11,13-14
+site/chapters/epic01-story001/08-cta.html
+  h_afc6b161d429e0 1-15,17-18
+site/chapters/epic01-story001/course.css
+  h_afc6b161d429e0 1-54
+site/chapters/epic01-story001/pages.json
+  h_afc6b161d429e0 5,14,19,24,29,34,39,44
+site/chapters/epic01-story002/01-cover.html
+  h_afc6b161d429e0 6,8-32,36-47,49-56,58,60,62
+site/chapters/epic01-story002/02-intro-workflow.html
+  h_afc6b161d429e0 10-11,13-17,20,22-24,26,43,49,56,59,62,69,74
+site/chapters/epic01-story002/03-tool-design.html
+  h_afc6b161d429e0 10-11,14-21,23,38,42-45,49-52,56,60-63,67-70,76,81
+site/chapters/epic01-story002/04-context-budget.html
+  h_afc6b161d429e0 10-11,13-21,23,34,38,42,54,58,60-62,66,72,77
+site/chapters/epic01-story002/05-tech-selection.html
+  h_afc6b161d429e0 10-11,13-18,23,25,27,38,40,44,46-48,53,55-57,62,64-66,71,76,81
+site/chapters/epic01-story002/06-product-insights.html
+  h_afc6b161d429e0 10-11,13-14,16-20,22,24,37-40,45-46,50,55,61,66
+site/chapters/epic01-story002/07-industry-comparison.html
+  h_afc6b161d429e0 10-11,14-25,27,38,40,57,63,69,75,81,87,93,99,104
+site/chapters/epic01-story002/08-why-no-rag.html
+  h_afc6b161d429e0 10-11,13-23,34,38,42-45,49-52,56,60-63,69,74
+site/chapters/epic01-story002/09-cursor-part1.html
+  h_afc6b161d429e0 10-11,13-19,21,23,34,38,42-45,49-51,55-57,61,65-68,74,79
+site/chapters/epic01-story002/10-cursor-part2.html
+  h_afc6b161d429e0 10-11,13-21,23,34,38,42-45,49,53-56,60,66,71
+site/chapters/epic01-story002/11-cursor-part3.html
+  h_afc6b161d429e0 10-11,13-21,23,34,38,42-45,49,53-56,62,67
+site/chapters/epic01-story002/12-agentic-search.html
+  h_afc6b161d429e0 10-11,13-19,21,32,37-38,41-43,49,54
+site/chapters/epic01-story002/13-swe-grep.html
+  h_afc6b161d429e0 10-11,13-19,21,32,37-38,41-43,46-50,54
+site/chapters/epic01-story002/14-ast-grep-concept.html
+  h_afc6b161d429e0 10-11,14-19,21,23,34,38,42-45,49-52,56,61,67,72
+site/chapters/epic01-story002/15-ast-grep-demo.html
+  h_afc6b161d429e0 10-11,13-16,18-19,21-23,25,27,38,44,56,65-70,75
+site/chapters/epic01-story002/16-open-questions.html
+  h_afc6b161d429e0 10-11,13-21,34,38,41,43,47,50,52,55,57,63
+site/chapters/epic01-story002/17-cta.html
+  h_afc6b161d429e0 10-13,15-18,26,28,30-31,35,40
+site/chapters/epic01-story002/pages.json
+  h_afc6b161d429e0 8,18,23,28,33,43,48,53,58,63,68,73,78,83,88
+site/chapters/epic01-story003/01-cover.html
+  h_afc6b161d429e0 6,8-32,36-47,49-53,55,57
+site/chapters/epic01-story003/02-intro.html
+  h_afc6b161d429e0 10-11,13-31,42,48,53-54,56,59-60,67,71,73,76-78,83,85-86
+site/chapters/epic01-story003/03-find-files.html
+  h_afc6b161d429e0 11-12,14-36,47,50,55,59,63,67,72,78-79,86-87,93,97,99-100
+site/chapters/epic01-story003/04-transition.html
+  h_afc6b161d429e0 10-11,13-14,16-20,22-24,31,37-40,46-47,51-52,59
+site/chapters/epic01-story003/05-benchmark-methodology.html
+  h_afc6b161d429e0 10-11,13,15-24,26-28,42-43,47,51-57,61,65-68,72-75,81
+site/chapters/epic01-story003/06-benchmark-data.html
+  h_afc6b161d429e0 10-11,13,15-24,27-37,51-52,56,65,72,93,100,104,107,110,114,116-117
+site/chapters/epic01-story003/07-benchmark-conclusion.html
+  h_afc6b161d429e0 10-11,13,15-31,45-46,53-54,60-61,67-68,74-75,83,85,90,92-93
+site/chapters/epic01-story003/08-debug-tower.html
+  h_afc6b161d429e0 10-11,13,15-16,18-34,48-49,57,63-64,70-71,77-78,84-85,91,97
+site/chapters/epic01-story003/09-debug-workflow.html
+  h_afc6b161d429e0 11-12,14,16-40,54-55,61,65,69,73,77,81,86-89,93,95,97-99
+site/chapters/epic01-story003/10-debug-arch.html
+  h_afc6b161d429e0 11-12,14,16-25,30,34-45,59-60,65,67-68,78,83,88,99,101,108,113
+site/chapters/epic01-story003/11-debug-practice.html
+  h_afc6b161d429e0 10-11,13,15-26,34,37,40-41,45,49-52,56-60,64-67,73,78
+site/chapters/epic01-story003/12-cta.html
+  h_afc6b161d429e0 10-13,15-18,26,28,30-31,35
+site/chapters/epic01-story003/pages.json
+  h_afc6b161d429e0 8,13,18,23,28,33,38,43,48,53,58,63
+site/chapters/epic01-story004/01-cover.html
+  h_afc6b161d429e0 6,8-33,37-59,62,64
+site/chapters/epic01-story004/02-intro.html
+  h_afc6b161d429e0 12,14,16-17,27-28,33,35-37,41-42,44-46,51,55
+site/chapters/epic01-story004/03-timeline.html
+  h_afc6b161d429e0 11,23-24,32-33,42-43,52-54,62-64,71
+site/chapters/epic01-story004/04-timeline-era3.html
+  h_afc6b161d429e0 10-12,14-16,26-27,34-35,44-46,54-56,64-66,72
+site/chapters/epic01-story004/05-system-user.html
+  h_afc6b161d429e0 16-17,27-28,36-38,44,47-49,55
+site/chapters/epic01-story004/06-message-stack.html
+  h_afc6b161d429e0 16-17,21-23,27,29,33-35,40-41,47
+site/chapters/epic01-story004/07-system-sections.html
+  h_afc6b161d429e0 13,25-26,29,31-35,41
+site/chapters/epic01-story004/08-user-xml.html
+  h_afc6b161d429e0 10-11,13-15,25-26,32-33,37-38,44
+site/chapters/epic01-story004/09-context-map.html
+  h_afc6b161d429e0 10-11,14-15,27-28,33-35,40,42,45-47,50-52,56,60-62,69
+site/chapters/epic01-story004/10-tool-loop.html
+  h_afc6b161d429e0 12-13,15,25-26,30-31,36-37,42-43,45,49
+site/chapters/epic01-story004/11-cache.html
+  h_afc6b161d429e0 11-12,14-17,20,23,25-31,41-42,45-46,48-50,53,55-56,58-59,65
+site/chapters/epic01-story004/12-s004-mapping.html
+  h_afc6b161d429e0 10-11,16-17,27-28,34-36,43-45,49,52-54,60
+site/chapters/epic01-story004/13-cta.html
+  h_afc6b161d429e0 10-13,15-18,26,28,30-31,35
+site/chapters/epic01-story004/_base-light.css
+  h_afc6b161d429e0 6-10,12-14
+site/chapters/epic01-story004/_page-shared.css
+  h_afc6b161d429e0 2-4,6,8-11,16,19-22
+site/chapters/epic01-story004/pages.json
+  h_afc6b161d429e0 8,13,18,23,28,33,38,43,48,53,58,63,68
+site/chapters/epic02-story001/01-cover.html
+  h_afc6b161d429e0 6,8-31,35-51,53-59,61,63
+site/chapters/epic02-story001/02-cross-readonly.html
+  h_afc6b161d429e0 14-15,18,21,26,34,41,44-45,51-52,56-57,62-63,66-70
+site/chapters/epic02-story001/03-two-tools.html
+  h_afc6b161d429e0 14-15,24-25,29,39-40,46-48,55-57,62,68
+site/chapters/epic02-story001/04-interface-language.html
+  h_afc6b161d429e0 14-15,21,24-25,29,39-40,54-55,58-59,62-63,70
+site/chapters/epic02-story001/05-granularity.html
+  h_afc6b161d429e0 14-15,23,31,38,41-42,46,52,56-57,63
+site/chapters/epic02-story001/06-coevolution.html
+  h_afc6b161d429e0 12,14,16-17,19-30,39-41,51-53,57,63,66,72,77-78,82-84,88-89,92-94,100
+site/chapters/epic02-story001/07-receipt.html
+  h_afc6b161d429e0 15,27,30,41,45-49,53-55,59-60,66
+site/chapters/epic02-story001/08-cta.html
+  h_afc6b161d429e0 10-11,13,15-18,26-29,31
+site/chapters/epic02-story001/pages.json
+  h_afc6b161d429e0 8,23,28,33,38,43
+site/chapters/epic02-story002/01-cover.html
+  h_afc6b161d429e0 1,3
+site/chapters/epic02-story002/02-edit-history.html
+  h_afc6b161d429e0 1-5
+site/chapters/epic02-story002/03-model-progress.html
+  h_afc6b161d429e0 1-4
+site/chapters/epic02-story002/04-thin-harness.html
+  h_afc6b161d429e0 1-4
+site/chapters/epic02-story002/05-one-line.html
+  h_afc6b161d429e0 1,3
+site/chapters/epic02-story002/06-tool-input.html
+  h_afc6b161d429e0 1
+site/chapters/epic02-story002/07-match-count.html
+  h_afc6b161d429e0 1
+site/chapters/epic02-story002/08-ambiguous.html
+  h_afc6b161d429e0 1,3-4
+site/chapters/epic02-story002/09-unique-edit.html
+  h_afc6b161d429e0 1,3,6
+site/chapters/epic02-story002/10-exact-match.html
+  h_afc6b161d429e0 1
+site/chapters/epic02-story002/11-replace-all.html
+  h_afc6b161d429e0 1,3,5
+site/chapters/epic02-story002/12-insert-delete.html
+  h_afc6b161d429e0 1-3
+site/chapters/epic02-story002/13-implementation.html
+  h_afc6b161d429e0 1-3
+site/chapters/epic02-story002/14-dollar-trap.html
+  h_afc6b161d429e0 1,3,5
+site/chapters/epic02-story002/15-boundaries.html
+  h_afc6b161d429e0 1
+site/chapters/epic02-story002/16-practice.html
+  h_afc6b161d429e0 1-2
+site/chapters/epic02-story002/17-next.html
+  h_afc6b161d429e0 1
+site/chapters/epic02-story002/course.css
+  h_afc6b161d429e0 4,7-10,12-15,31
+site/chapters/epic02-story002/pages.json
+  h_afc6b161d429e0 2,5,15,24,34,43,53,62,70,78,87,96,106,115,124,132,140,149,159
+site/chapters/epic02-story003/01-cover.html
+  h_afc6b161d429e0 6,8-31,35-45,47-54,56,58
+site/chapters/epic02-story003/02-recap.html
+  h_afc6b161d429e0 19-20,22-25
+site/chapters/epic02-story003/03-why-terminal.html
+  h_afc6b161d429e0 19-20,22-25
+site/chapters/epic02-story003/04-uncertainty.html
+  h_afc6b161d429e0 17,20-21,23,26-27,31,34-35
+site/chapters/epic02-story003/05-five-map.html
+  h_afc6b161d429e0 19-20,25-26,30-31,35-36,40-41,45-46,49
+site/chapters/epic02-story003/06-receipt-text.html
+  h_afc6b161d429e0 10-12,22-23,25,31-33
+site/chapters/epic02-story003/07-receipt-endings.html
+  h_afc6b161d429e0 10,21-22,27-28,32-33,37-38,42-43,47-48,51-52
+site/chapters/epic02-story003/08-long-output.html
+  h_afc6b161d429e0 19-20,22-28
+site/chapters/epic02-story003/09-no-kill.html
+  h_afc6b161d429e0 20-21,23-24,27-28,31-32,35
+site/chapters/epic02-story003/10-shell-env.html
+  h_afc6b161d429e0 23-24,26,31-32,38-39,43
+site/chapters/epic02-story003/11-lifecycle.html
+  h_afc6b161d429e0 18,20,23,25,35-36,38-42
+site/chapters/epic02-story003/12-recap-close.html
+  h_afc6b161d429e0 11,23-24,26,28-32,34
+site/chapters/epic02-story003/13-cta.html
+  h_afc6b161d429e0 10-11,13,15-16,18,26-29,31
+site/chapters/epic02-story003/_prose.css
+  h_afc6b161d429e0 3-4,7,11,21,26-27,29-31
+site/chapters/epic02-story003/pages.json
+  h_afc6b161d429e0 8,13,18,23,28,33,38,43,48,53,58,63,68
+site/chapters/epic02-story004/01-cover.html
+  h_afc6b161d429e0 2,4-6,10-11
+site/chapters/epic02-story004/02-why-human.html
+  h_afc6b161d429e0 5,7,16-17
+site/chapters/epic02-story004/03-core-principle.html
+  h_afc6b161d429e0 5,7-8,10,12,14,16,18
+site/chapters/epic02-story004/04-why-pty.html
+  h_afc6b161d429e0 5,7-11
+site/chapters/epic02-story004/05-confirmation.html
+  h_afc6b161d429e0 5,7,10-13
+site/chapters/epic02-story004/06-entry-points.html
+  h_afc6b161d429e0 5,7,9-10,12-14
+site/chapters/epic02-story004/07-output-boundary.html
+  h_afc6b161d429e0 5,7,11,16-18
+site/chapters/epic02-story004/08-control-keys.html
+  h_afc6b161d429e0 5,7-11
+site/chapters/epic02-story004/09-return-input.html
+  h_afc6b161d429e0 5,7-10
+site/chapters/epic02-story004/10-process-ownership.html
+  h_afc6b161d429e0 5,7,9-10
+site/chapters/epic02-story004/11-verification.html
+  h_afc6b161d429e0 5,8-10,12-13
+site/chapters/epic02-story004/12-practice.html
+  h_afc6b161d429e0 5,7-8,10-13
+site/chapters/epic02-story004/13-close.html
+  h_afc6b161d429e0 4-5,8-10,12-13
+site/chapters/epic02-story004/course.css
+  h_afc6b161d429e0 5,8-9,50,55-56,61,77,79
+site/chapters/epic02-story004/pages.json
+  h_afc6b161d429e0 2,5,13,24,36,46,56,65,76,87,97,105,113,125,136
+site/chapters/epic03-story001/01-cover.html
+  h_afc6b161d429e0 3-4
+site/chapters/epic03-story001/02-follow-up.html
+  h_afc6b161d429e0 2-4
+site/chapters/epic03-story001/03-request-history.html
+  h_afc6b161d429e0 2,5-6
+site/chapters/epic03-story001/04-session-turn-loop.html
+  h_afc6b161d429e0 2-3
+site/chapters/epic03-story001/05-session-owner.html
+  h_afc6b161d429e0 2,13-14
+site/chapters/epic03-story001/06-tool-pairs.html
+  h_afc6b161d429e0 2,7-8
+site/chapters/epic03-story001/07-failed-after-write.html
+  h_afc6b161d429e0 2-5
+site/chapters/epic03-story001/08-partial-stream.html
+  h_afc6b161d429e0 2,4
+site/chapters/epic03-story001/09-new-session.html
+  h_afc6b161d429e0 2-5
+site/chapters/epic03-story001/10-verification.html
+  h_afc6b161d429e0 2,4-5
+site/chapters/epic03-story001/11-practice.html
+  h_afc6b161d429e0 2,5-6
+site/chapters/epic03-story001/12-next.html
+  h_afc6b161d429e0 2-4
+site/chapters/epic03-story001/13-manual-compact.html
+  h_afc6b161d429e0 2-4,8
+site/chapters/epic03-story001/14-failure-boundaries.html
+  h_afc6b161d429e0 2-4
+site/chapters/epic03-story001/15-summary-budget.html
+  h_afc6b161d429e0 2,4-5
+site/chapters/epic03-story001/16-verification.html
+  h_afc6b161d429e0 2-5
+site/chapters/epic03-story001/17-practice.html
+  h_afc6b161d429e0 2,5-7
+site/chapters/epic03-story001/18-next.html
+  h_afc6b161d429e0 2-3,5
+site/chapters/epic03-story001/course.css
+  h_afc6b161d429e0 5,8-10,16-17,66
+site/chapters/epic03-story002/02-scope.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story002/03-gate.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story002/04-three-actions.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story002/05-competitors.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story002/06-modes.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story002/07-rule-order.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story002/08-exact-match.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story002/12-paths.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story002/course.css
+  h_afc6b161d429e0 14,16
+site/chapters/epic03-story002/pages.json
+  h_afc6b161d429e0 58,66,74,111
+site/chapters/epic03-story003/02-silence.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/03-layout.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/04-products.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/05-channels.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/06-identity.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/07-turn-state.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/08-tool-state.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/09-approval.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/10-focus.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/11-cancel.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/12-evidence.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/13-draft.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/14-input.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/15-details.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/16-handoff.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/17-practice.html
+  h_afc6b161d429e0 1,3
+site/chapters/epic03-story003/18-next.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story003/course.css
+  h_afc6b161d429e0 2
+site/chapters/epic03-story003/pages.json
+  h_afc6b161d429e0 31,40,52,61,70,79,88,98,109,119,129,139,148,158,167,175
+site/chapters/epic03-story004/07-save-twice.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story004/08-publish.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story004/pages.json
+  h_afc6b161d429e0 67,76
+site/chapters/epic03-story005/20-next.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story005/pages.json
+  h_afc6b161d429e0 192
+site/chapters/epic03-story006/01-cover.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/02-boundary.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/03-options.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/04-boundary-hook.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/05-scope.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/06-chunks.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/07-algorithm.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/08-manifest.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/09-bounds.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/10-gc.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/11-pending.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/12-conflict.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/13-restore.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/14-paths.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/15-tui.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/16-cli.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/17-benchmark.html
+  h_afc6b161d429e0 1
+site/chapters/epic03-story006/18-practice.html
+  h_afc6b161d429e0 1-2
+site/chapters/epic03-story006/course.css
+  h_afc6b161d429e0 2
+site/chapters/epic03-story006/pages.json
+  h_afc6b161d429e0 33,43,52,61,70,78,87,96,104,113,122,131,140,149,158,166
+site/chapters/epic04-story001/02-written-before-failure.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/03-three-failures.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/04-error-matrix.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/05-one-retry-owner.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/06-attempt-identity.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/10-stream-end.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/11-tool-correction.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/12-approval.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/13-budgets.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/14-batch-pairing.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/15-native-outcomes.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story001/pages.json
+  h_afc6b161d429e0 24,33,43,53,63,102,111,120,130,140,149
+site/chapters/epic04-story002/03-reuse.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story002/04-receipt.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story002/05-flow.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story002/06-sizes.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story002/07-utf8.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story002/09-long-line.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story002/10-permission.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story002/12-lifecycle.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story002/13-restart.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story002/14-failure.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story002/pages.json
+  h_afc6b161d429e0 32,42,50,59,69,87,97,107,115,125
+site/chapters/epic04-story003/04-views.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/05-constraints.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/06-states.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/07-references.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/08-timeline.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/09-capacity.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/10-large-result.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/11-history.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/12-recursive.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/14-score.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/15-task.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/18-next.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story003/course.css
+  h_afc6b161d429e0 2
+site/chapters/epic04-story003/pages.json
+  h_afc6b161d429e0 32,42,51,60,70,78,87,97,106,115,125,136
+site/chapters/epic04-story004/02-incident.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/04-timeline.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/05-states.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/06-before.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/07-receipt.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/09-batch.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/10-files.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/11-shell.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/12-permissions.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/13-guards.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/14-interface.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/16-storage.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/17-practice.html
+  h_afc6b161d429e0 1
+site/chapters/epic04-story004/pages.json
+  h_afc6b161d429e0 22,31,41,50,60,70,79,88,97,107,117,126,136
+site/chapters/epic05-story001/02-standard.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story001/03-scope.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story001/04-priority.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story001/05-request.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story001/06-replan.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story001/07-changed.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story001/pages.json
+  h_afc6b161d429e0 22,31,40,50,59,68
+site/chapters/epic05-story002/02-layers.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story002/03-package.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story002/04-selection.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story002/05-before-work.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story002/06-resources.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story002/07-scripts.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story002/pages.json
+  h_afc6b161d429e0 22,32,42,52,62,72
+site/chapters/epic05-story003/02-roles.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story003/03-stdio.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story003/04-trust.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story003/05-catalogue.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story003/06-results.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story003/07-recall.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story003/08-unknown.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story003/pages.json
+  h_afc6b161d429e0 23,32,42,53,64,75,85
+site/chapters/epic05-story004/02-purpose.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story004/03-stages.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story004/04-trust.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story004/05-before.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story004/06-after.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story004/07-completion.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story004/08-protocol.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story004/09-guardian.html
+  h_afc6b161d429e0 1
+site/chapters/epic05-story004/pages.json
+  h_afc6b161d429e0 23,33,43,53,63,74,85,95
+site/course.json
+  h_afc6b161d429e0 8,14,20,26,32,41,51-64,71,73-84,91-107,114,116-130,137-147,149-150,152-154,161,163-175,182-198,205-225,235,243,245-259,273,275,277-280,287,293-303,310,314-317,323-329,336,340-348,350-353,355-359,366,370-375,377-379,390,392,400,404,408,412,416,420,424-426,433,437-447,454,459-472,479,484-492,499,504-512,519,524,526,528-531,538,542-543,545-550,557,562-568,570-571,578,582,584,589,591-592,599,603-613,620,622-627,637,645,647-659,666,670-671,673-678,680,682,684-688,695,699-700,702,704,706,708-709,711-712,715-718,725,727,729-732,734-735,737-739,746,751-762,769,774-776,781,786,801,803,805-808,815,820-821,823-824,826-827,829-830,832-836,843,848-849,852,854-855,857-858,860-861,863-866,873,878-879,881,883,885,887,889,891-897,904,909-911,913-917,920-922,929,931,933-944,951,953-958,968,976,978-991,998,1002-1003,1005-1013,1015-1017,1024,1028-1029,1032-1033,1037-1038,1042-1044,1047-1050,1057,1061-1062,1065-1066,1070-1072,1075-1077,1080-1083,1090,1094-1095,1098-1099,1101-1103,1105-1112,1119,1123-1127,1129,1131,1133-1135,1138-1140,1147,1151-1153,1156,1159,1162,1165,1168-1169,1176,1180-1181,1184-1185,1187-1189,1196,1200-1201,1203-1205,1207-1213,1215,1217-1220,1227,1231-1232,1234-1235,1238-1239,1242-1245,1252,1256-1268,1275,1279-1280,1284-1286,1290-1293,1295-1298,1305,1307-1312,1322,1330,1332-1346,1355,1357-1358,1360-1361,1363-1367,1378-1379,1381-1383,1385-1389,1396,1400-1401,1411-1417,1424,1426,1428-1430,1434-1437,1444,1448-1451,1455-1456,1460-1464,1466-1467,1469-1471,1478,1483-1494,1501,1504-1508,1518,1526-1535,1538-1539,1546,1548-1550,1552-1553,1556-1557,1560-1561,1563,1570,1572-1575,1580-1582,1584-1585,1592,1594-1597,1599,1601-1604,1607-1616,1623,1625-1627,1629-1630,1634-1640,1647,1649-1653,1655-1656,1658-1659,1661-1662,1669-1679,1681-1686,1693-1700,1702,1705,1707,1714,1716-1719,1723,1725,1730,1737,1739-1742,1744-1746,1748-1750,1757,1759-1762,1766-1768,1770,1772-1773,1780,1782-1786,1788,1791-1792,1795-1796,1803-1814,1816,1823,1825-1828,1830-1832,1834-1836,1843,1845-1854,1861,1863-1875,1882-1891,1893,1903,1911,1913-1926,1933,1937-1943,1950,1954-1960,1967,1969,1971-1976,1978-1980,1987,1991-1993,1995-1996,1998-1999,2001-2002,2004-2005,2007-2009,2016,2020-2023,2029-2031,2038,2042-2044,2046-2047,2049-2050,2052-2053,2055-2056,2058-2060,2067,2071-2080,2087,2091-2100,2107,2111-2114,2116-2117,2119-2121,2128,2132-2139,2146,2150-2159,2166,2168-2173,2183,2191,2193-2197,2199,2205-2206,2213,2215-2219,2229-2233,2240,2242,2245-2249,2251-2252,2254-2255,2257-2259,2266,2268-2269,2271-2272,2275,2277,2279-2280,2282-2284,2291,2293-2294,2296-2297,2301-2307,2314,2316-2320,2324-2325,2329-2331,2338,2340-2341,2343-2344,2350,2355-2358,2365,2367,2370-2380,2387-2397,2399-2400,2402-2403,2410,2412-2416,2419-2425,2432-2449,2456,2458-2462,2464-2465,2467,2471-2472,2475-2476,2483-2498,2508,2518,2522-2523,2525,2527,2529-2530,2539,2541,2543,2545,2547-2551,2560,2562,2564,2567-2571,2580,2582-2584,2587-2588,2591,2600,2602,2616,2618-2619,2628,2630,2642-2643,2652,2654,2656,2658-2659,2662-2663,2672,2674,2679-2684,2693,2695-2696,2699,2701-2702,2704-2705,2714,2716,2718-2720,2722,2724-2725,2734,2736-2737,2739,2741,2744-2747,2756,2758-2759,2761-2768,2777,2779-2780,2783-2785,2790,2799,2801-2808,2817,2819,2822,2826,2828-2829,2838,2840-2847,2856,2858,2863-2870,2879,2881-2887,2892,2902,2912,2917,2927,2936,2939-2940,2956,2965,2968-2969,2982-2984,2993,2996-2997,3016,3025,3028-3029,3052,3059,3061,3063-3065,3098,3105,3107-3111,3130,3137,3139,3141-3143,3156,3165,3169,3195,3199,3222,3226,3249,3251,3253-3255,3271,3280,3284,3306,3310,3334,3343,3360,3364,3382,3392,3397,3406,3415,3418-3419,3434,3441,3443-3444,3446-3447,3472,3479,3481-3485,3506,3513,3515-3519,3535-3536,3543,3545-3549,3559,3564-3565,3572,3574-3578,3590,3597,3599-3603,3614-3616,3623,3625-3629,3643,3650,3652-3656,3659-3660,3663,3668-3670,3677,3679-3683,3686,3688,3690,3695-3696,3703,3705-3709,3717,3723,3725-3726,3733,3735-3739,3746-3747,3754,3756-3760,3766-3770,3772,3774,3776,3778-3779,3786,3788-3792,3794,3796-3798,3800,3803,3810,3812-3816,3820,3823-3829,3836,3838-3842,3846-3849,3851-3853,3855-3858,3865,3867-3869,3871-3872,3874,3876,3879-3880,3890,3900,3905,3915,3924,3928,3948,3952,3971,3975,4000,4004,4026,4030,4048,4050,4052-4054,4071,4078,4080-4084,4094,4103,4107,4130,4134,4149,4153,4170,4174,4196,4200,4222,4226,4245,4254,4272,4276,4295,4299,4324,4331,4350,4354,4375,4379,4399,4409,4414,4425,4434,4438,4459,4463,4484,4488,4507,4511,4531,4535,4557,4561,4580,4584,4604,4608,4627,4631,4648,4652,4670,4674,4693,4697,4713,4717,4739,4743,4763,4767,4784,4788,4807,4814,4833,4837,4857,4859-4863,4866,4869-4871,4881,4891,4896,4902-4905,4914,4917-4918,4920,4923,4926,4930-4931,4938,4940,4942-4946,4948-4949,4951-4952,4955-4956,4963-4970,4972-4973,4975-4976,4978-4979,4981,4988,4990-4994,5000-5004,5011,5013-5017,5022,5027-5029,5036,5038-5050,5057,5059-5063,5071-5073,5080,5082-5086,5088-5090,5092-5096,5103-5110,5112,5114,5116-5119,5126,5128-5139,5146,5148-5152,5158-5162,5169-5187,5194-5202,5204-5205,5207-5208,5210-5212,5219,5221-5225,5230-5235,5242-5255,5257-5258,5265,5267-5271,5275,5277-5279,5286,5288-5292,5295-5297,5299-5300,5302-5305,5315,5325,5330,5342,5349,5351-5355,5365,5370-5374,5381-5400,5407,5409-5413,5419,5421,5423-5427,5429-5432,5439-5446,5448,5450,5454,5459,5466-5473,5477,5490-5492,5501,5505,5528,5532,5554,5571,5581,5583-5584,5586-5587,5590,5592-5593,5595-5597,5600,5607,5609-5613,5619-5621,5628,5630-5634,5637-5639,5641-5646,5653,5655-5659,5661-5662,5664,5666,5669-5670,5672-5676,5683,5685-5689,5695,5698,5701-5704,5711,5713-5717,5719-5720,5723,5726-5727,5730-5733,5742,5746,5767,5771,5791,5795,5818,5828,5833,5843,5852,5856,5877-5885,5887-5888,5890-5892,5899-5906,5908-5909,5912,5914-5915,5918-5919,5926,5928-5932,5937-5938,5941-5942,5949,5951-5963,5970,5972-5976,5990-5994,6003,6007,6022,6024-6028,6030-6031,6033-6037,6044-6056,6058-6060,6067,6069-6073,6077,6079,6081-6082,6089-6100,6102-6106,6113-6121,6123-6125,6129-6131,6140,6144,6162,6166,6190,6200,6205,6213,6222,6226,6243,6245-6246,6248-6249,6253,6257-6258,6265-6272,6286-6288,6295-6313,6320,6322-6323,6325-6326,6328-6329,6331,6333-6335,6342,6344-6348,6354-6357,6364,6366-6370,6372,6378-6381,6388,6390-6394,6400-6402,6409,6411-6415,6417,6422,6429,6431-6435,6442,6444-6445,6447-6448,6455-6463,6476-6478,6485-6492,6494,6496-6501,6508,6510-6514,6516-6524,6533,6537,6559,6569,6574,6584,6591,6593-6597,6599,6603-6606,6613-6629,6636-6651,6658-6673,6680,6682-6686,6688,6692-6695,6702,6704-6708,6711,6714,6717-6719,6726-6733,6738-6739,6741,6744-6745,6752-6768,6775,6777-6787,6794,6796-6809,6816,6818-6822,6825-6827,6829,6836-6848,6850-6853,6860,6862-6866,6870,6872-6875,6885,6895,6900,6909,6916,6918-6922,6926-6929,6936,6938-6942,6949,6956,6958-6969,6976,6978-6990,6997-7013,7020-7030,7032,7034-7035,7044,7048,7066,7070,7088,7092,7110,7120,7125,7133,7140,7142-7146,7148-7149,7152-7153,7156-7157,7159,7166,7168-7172,7182,7189-7200,7202-7205,7212-7228,7235,7237-7241,7244-7245,7247-7251,7258,7260-7264,7266-7273,7282,7286,7309,7313,7332,7336,7354,7358,7382,7392,7397,7406,7413,7415-7419,7421,7424,7427,7429-7431,7438,7440-7444,7446-7452,7459,7461-7465,7469-7470,7472-7476,7483,7485-7489,7493,7496-7498,7505-7513,7515-7516,7518,7520-7521,7523-7525,7532-7540,7542-7544,7546-7548,7555-7571,7580,7584,7607,7611,7629,7633,7653,7663,7668,7676,7683-7698,7705-7721,7728,7730-7734,7737-7740,7743-7745,7752-7759,7763-7772,7779-7788,7790-7796,7803-7819,7826,7828-7832,7834-7835,7837-7840,7847,7849-7862,7871,7875,7892,7896,7915,7919
+site/index.html
+  h_afc6b161d429e0 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e7fe2c5ac318262a589114e96062dacca9f1edb5",
+  "prompts": {},
+  "humans": {
+    "h_afc6b161d429e0": {
+      "author": "周鸿轩 <zhouhongxuan@BakMacBook-Pro.local>"
+    }
+  }
+}
