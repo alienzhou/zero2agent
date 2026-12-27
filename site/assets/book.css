@@ -47,8 +47,10 @@ kbd { font: 10px/1.5 ui-monospace, monospace; border: 1px solid var(--line); bor
 .chapter-link[aria-current]:hover, .course-home[aria-current]:hover { background: var(--accent-soft); }
 .chapter-number { font: 11px/1.8 ui-monospace, monospace; color: var(--muted); min-width: 19px; }
 .chapter-check { margin-left: auto; color: var(--green); font-size: 13px; }
-.sidebar-footer { border-top: 1px solid var(--line); margin-top: auto; padding: 22px 12px 0; font-size: 10px; color: var(--muted); }
-.sidebar-footer a { display: block; margin-top: 7px; font-size: 11px; }
+.sidebar-footer { border-top: 1px solid var(--line); margin-top: auto; padding: 20px 12px 0; font-size: 10px; color: var(--muted); }
+.sidebar-links { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin-top: 10px; }
+.sidebar-footer a { font-size: 11px; color: var(--muted); }
+.sidebar-footer a:hover { color: var(--accent); }
 .status-dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--green); margin-right: 8px; }
 .book-layout { margin: var(--header) 0 0 var(--sidebar); display: grid; grid-template-columns: minmax(0,1fr) 216px; max-width: 1510px; }
 #main { min-width: 0; padding: 50px clamp(24px,4vw,64px) 70px; outline: none; }
@@ -130,7 +132,10 @@ kbd { font: 10px/1.5 ui-monospace, monospace; border: 1px solid var(--line); bor
 .chapter-pagination a:last-child { text-align: right; }
 .chapter-pagination span { display: block; font-size: 10px; color: var(--muted); margin-bottom: 5px; }
 .chapter-pagination strong { font-weight: 550; font-size: 12px; }
-.book-footer { margin-top: 45px; color: var(--muted); font-size: 10px; border-top: 1px solid var(--line); padding-top: 19px; }
+.book-footer { margin-top: 45px; color: var(--muted); font-size: 11px; border-top: 1px solid var(--line); padding-top: 19px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; }
+.book-footer a { color: var(--ink); border-bottom: 1px solid var(--line); }
+.book-footer a:hover, .outline-note a:hover { color: var(--accent); border-color: var(--accent); }
+.footer-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
 .mobile-only { display: none; }
 .loading { padding: 50px; color: var(--muted); }
 .scrim { position: fixed; inset: var(--header) 0 0; z-index: 39; background: #0006; }

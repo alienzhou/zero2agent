@@ -1,18 +1,18 @@
 :root{--paper:#F4F1EA;--ink:#1A1A1A;--muted:#55524E;--accent:#C42D2D;--line:#CEC8BE;--panel:#EBE7DE}
 *{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--paper);color:var(--ink)}
 body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}
-.sheet{width:1080px;height:1440px;padding:70px 84px;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);position:relative}
+.sheet{width:1080px;height:1440px;padding:60px 80px;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);position:relative;overflow:hidden}
 .page-header{height:48px;flex:none;display:flex;justify-content:space-between;border-bottom:2px solid var(--ink);font-size:22px;font-weight:650;letter-spacing:1px}
 .page-number{font:700 28px/1 Georgia,serif;color:var(--accent)}
-.heading{margin-top:42px;flex:none}h1{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;font-size:64px;line-height:1.25;font-weight:900;margin:0;letter-spacing:-1px;text-wrap:balance}
-.deck{font-size:32px;color:var(--muted);line-height:1.6;margin:20px 0 0;text-wrap:pretty}
-.content{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:32px;padding-top:32px}
-p{font-size:34px;line-height:1.65;margin:0;text-wrap:pretty}h2{font-size:38px;line-height:1.45;margin:0 0 14px;text-wrap:pretty}h3{font-size:34px;line-height:1.45;margin:0 0 10px;text-wrap:pretty}
+.heading{margin-top:34px;flex:none}h1{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;font-size:62px;line-height:1.22;font-weight:900;margin:0;letter-spacing:-1px;text-wrap:balance}
+.deck{font-size:31px;color:var(--muted);line-height:1.55;margin:16px 0 0;text-wrap:pretty}
+.content{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:18px;padding-top:16px}
+p{font-size:32px;line-height:1.58;margin:0;text-wrap:pretty}h2{font-size:36px;line-height:1.4;margin:0 0 10px;text-wrap:pretty}h3{font-size:33px;line-height:1.4;margin:0 0 8px;text-wrap:pretty}
 code,pre{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-variant-ligatures:none}code{font-size:.9em;background:var(--panel);padding:2px 5px;white-space:nowrap}
-pre{font-size:32px;line-height:1.7;margin:0;white-space:pre-wrap;overflow-wrap:break-word;text-wrap:pretty}
-.accent{color:var(--accent)}.muted{color:var(--muted)}.note{font-size:30px;line-height:1.6;color:var(--muted)}.label{font-size:26px;line-height:1.5;letter-spacing:.5px;color:var(--muted);margin-bottom:16px}
-.code-box{background:var(--panel);border:1px solid var(--line);padding:28px 32px}.code-box .label{margin-bottom:18px}.code-box .target{background:#F7DBD4;box-shadow:-8px 0 0 #C42D2D}
-.receipt{background:#1A1A1A;color:#F4F1EA;padding:28px 32px}.receipt .label{color:#C8C1B8}.receipt pre{font-size:30px;line-height:1.6}.receipt .accent{color:#ED8077}
+pre{font-size:30px;line-height:1.6;margin:0;white-space:pre-wrap;overflow-wrap:break-word;text-wrap:pretty}
+.accent{color:var(--accent)}.muted{color:var(--muted)}.note{font-size:28px;line-height:1.54;color:var(--muted)}.label{font-size:25px;line-height:1.45;letter-spacing:.5px;color:var(--muted);margin-bottom:12px}
+.code-box{background:var(--panel);border:1px solid var(--line);padding:22px 28px}.code-box .label{margin-bottom:14px}.code-box .target{background:#F7DBD4;box-shadow:-8px 0 0 #C42D2D}
+.receipt{background:#1A1A1A;color:#F4F1EA;padding:22px 28px}.receipt .label{color:#C8C1B8}.receipt pre{font-size:29px;line-height:1.55}.receipt .accent{color:#ED8077}
 .request{border-left:5px solid var(--accent);padding:12px 0 12px 28px}.request p{font-size:38px;font-weight:650}
 .compare{display:grid;grid-template-columns:1fr 1fr;gap:36px}.compare section+section{border-left:1px solid var(--line);padding-left:36px}.compare h2{font-size:35px}.compare p{font-size:32px}.compare .label{color:var(--accent)}
 .param-list{border-top:2px solid var(--ink)}.param-row{display:grid;grid-template-columns:270px 1fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}.param-row code{font-size:29px;background:none;padding:0}.param-row h2{font-size:34px;margin:0 0 8px}.param-row p{font-size:32px}.param-row .value{font:28px/1.6 Menlo,monospace;color:var(--accent);margin-top:8px}
@@ -28,7 +28,7 @@ pre{font-size:32px;line-height:1.7;margin:0;white-space:pre-wrap;overflow-wrap:b
 .practice .step{padding:22px 0}.practice .step code{font-size:29px}.practice .step h2{font-size:35px}.practice .code-box pre{font-size:29px}
 .cover{padding:50px}.cover-frame{height:1340px;border:3px solid var(--ink);padding:54px;display:flex;flex-direction:column;position:relative}.cover-frame::after{content:"";position:absolute;inset:12px;border:1px solid var(--ink);pointer-events:none}
 .cover .page-header{height:50px;font-size:22px;position:relative;z-index:1;border-bottom-width:3px}.cover .page-number{font:650 22px/1.35 -apple-system,"PingFang SC",sans-serif}
-.masthead{padding:38px 0 32px;position:relative;z-index:1}.overline{font-size:26px;line-height:1.5;letter-spacing:1px;font-weight:650}.cover-title{font-size:86px;line-height:1.22;margin:20px 0 22px}.cover-sub{font-size:33px;line-height:1.5;font-weight:650}
+.masthead{padding:28px 0 24px;position:relative;z-index:1}.overline{font-size:26px;line-height:1.45;color:var(--muted);margin-top:6px}.cover-title{font-size:80px;line-height:1.2;margin:0;white-space:nowrap;letter-spacing:-2px}.cover-sub{font:700 46px/1.28 Georgia,"Songti SC",serif;margin:18px 0 8px}.cover-promise{font-size:28px;line-height:1.5;color:var(--ink)}
 .cover-hero{flex:1;border:2px solid var(--ink);background:repeating-linear-gradient(45deg,#EAE5DC 0 2px,transparent 2px 12px);padding:30px;display:flex;flex-direction:column;justify-content:center;gap:30px;position:relative;z-index:1}
 .hero-label{align-self:center;background:var(--accent);color:#FFF8EF;font-size:33px;font-weight:700;padding:10px 22px;transform:rotate(-2deg)}
 .hero-code{background:#1A1A1A;color:#F4F1EA;padding:28px 26px}.hero-code pre{font-size:31px;line-height:1.7}.hero-code .label{color:#C8C1B8}.hero-code .accent{color:#ED8077}.hero-caption{font-size:34px;font-weight:650;text-align:center}

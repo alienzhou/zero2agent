@@ -5,67 +5,67 @@
   "pages": [
     {
       "file": "01-cover.html",
-      "title": "把 Prompt 组织起来",
+      "title": "组织 Prompt 与上下文",
       "number": 1
     },
     {
       "file": "02-intro.html",
-      "title": "框架与上下文，两条线一起看",
+      "title": "为什么变，今天该怎么摆",
       "number": 2
     },
     {
       "file": "03-timeline.html",
-      "title": "2023–2024：从一段到分层",
+      "title": "2023–2024：从单段大字符串走向分层",
       "number": 3
     },
     {
       "file": "04-timeline-era3.html",
-      "title": "2025–2026：上下文的演进",
+      "title": "2025–2026：System 更精炼，分工更明确",
       "number": 4
     },
     {
       "file": "05-system-user.html",
-      "title": "System 与 User 的职责",
+      "title": "第一道分界：System vs User",
       "number": 5
     },
     {
       "file": "06-message-stack.html",
-      "title": "Message List 的完整结构",
+      "title": "一次模型请求的全景栈",
       "number": 6
     },
     {
       "file": "07-system-sections.html",
-      "title": "System Prompt 的五个部分",
+      "title": "System Prompt 的五个模块",
       "number": 7
     },
     {
       "file": "08-user-xml.html",
-      "title": "User Prompt 的两层包装",
+      "title": "User Message 的两层 XML 包装",
       "number": 8
     },
     {
       "file": "09-context-map.html",
-      "title": "各种上下文放在哪里",
+      "title": "五类信息该放进哪个通道",
       "number": 9
     },
     {
       "file": "10-tool-loop.html",
-      "title": "工具反馈怎样进入对话",
+      "title": "工具反馈怎样进入消息列表",
       "number": 10
     },
     {
       "file": "11-cache.html",
-      "title": "缓存与每轮刷新",
+      "title": "什么该吃缓存，什么按轮刷新",
       "number": 11
     },
     {
       "file": "12-s004-mapping.html",
-      "title": "对应 Zero2Agent 的实现",
+      "title": "对应 Zero2Agent S004 的实现",
       "number": 12
     },
     {
       "file": "13-cta.html",
-      "title": "源码与下一步",
+      "title": "源码复现与下一阶段",
       "number": 13
     }
   ]

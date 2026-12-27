@@ -17,22 +17,22 @@
       <span class="serif">Zero2Agent • 核心机制 · 长命令</span>
       <span class="page-num serif">09</span>
     </div>
-    <div class="title serif">跑太久<br>可以不杀、可以转后台</div>
-    <div class="subtitle">等太久时，可以让命令在后台继续跑</div>
+    <div class="title serif">命令运行太久时：<br>用「取消 / 转后台」替代盲目强杀</div>
+    <div class="subtitle">慢构建与常驻开发服务不应被 10 秒闹钟一刀切杀死</div>
     <div class="content prose">
-      <p class="p">有人想加 timeout：到时间就自动 kill。这个工具<span class="hl">没有 timeout</span>。杀掉了不能恢复，电脑也分不清是该等还是该停。</p>
-      <p class="p">做法是：<span class="hl">跑过一段时间后，你可以把命令转到后台</span>。程序继续跑，Agent 可以先做别的事（有界面时要你点一下确认，不会自动杀）。你也可以随时<strong>取消</strong>：</p>
+      <p class="p">很多工具设固定超时（例如 10 秒自动 <code>kill</code>）。但宿主程序分不清当前跑的是卡死的脚本、耗时较长的全量编译，还是本来就不会退出的 <code>npm run dev</code>。<span class="hl">盲目强杀不可逆，还会打断正常构建</span>。</p>
+      <p class="p">因此我们把决定权交给开发者，提供两条独立快捷键（不占用易误退整场的 <code>Ctrl-C</code>）：</p>
       <div class="duo">
         <div class="cell">
-          <div class="key">取消</div>
-          <div class="d">不想等了，停掉命令和它起的子进程。已经打出来的字照样返回。</div>
+          <div class="key">Ctrl-X · 立即取消</div>
+          <div class="d">命令运行期间全程可用：终止当前进程组，把已打印的输出连同 <code>cancelled</code> 状态交回模型。</div>
         </div>
         <div class="cell">
-          <div class="key">转后台</div>
-          <div class="d">到提示时间后你可以选：命令在后台继续跑，你和 Agent 继续聊天。</div>
+          <div class="key">Ctrl-S · 转入后台</div>
+          <div class="d">命令运行满 10 秒后出现提示：让进程在后台继续跑，立即把 PID 与日志路径交回模型继续对话。</div>
         </div>
       </div>
-      <div class="callout">在 CI 里没有界面、不能按键。那种情况要在外面自己加 timeout。工具不会假装内置「120 秒必杀」。</div>
+      <div class="callout">边界说明：在无交互终端（如自动化 CI 流水线）中无法按键，调用方应在外部脚本层显式包裹超时控制。</div>
     </div>
   </div>
 </div>

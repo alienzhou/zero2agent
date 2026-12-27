@@ -9,12 +9,12 @@
     .flow-row { display: flex; align-items: stretch; gap: 24px; flex: 1; min-height: 0; }
     .flow-block { flex: 1; border: 2px solid #1A1A1A; background: #FDFCF9; padding: 36px 32px; display: flex; flex-direction: column; }
     .flow-tag { font-size: 14px; color: #D32F2F; font-weight: bold; letter-spacing: 2px; margin-bottom: 14px; }
-    .flow-title { font-size: 42px; font-weight: 800; color: #1A1A1A; margin-bottom: 24px; line-height: 1.25; }
+    .flow-title { font-size: 40px; font-weight: 800; color: #1A1A1A; margin-bottom: 24px; line-height: 1.25; }
     .flow-list { margin: 0; padding: 0; list-style: none; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
-    .flow-list li { font-size: 34px; color: #4A4A4A; line-height: 1.5; padding-left: 22px; position: relative; }
+    .flow-list li { font-size: 31px; color: #4A4A4A; line-height: 1.5; padding-left: 22px; position: relative; }
     .flow-list li::before { content: '—'; position: absolute; left: 0; color: #D32F2F; }
-    .arrow-bridge { text-align: center; font-size: 40px; color: #D32F2F; line-height: 1; padding: 8px 0; flex-shrink: 0; }
-    .bridge-note { text-align: center; font-size: 34px; color: #666666; line-height: 1.55; padding: 0 24px; flex-shrink: 0; }
+    .arrow-bridge { text-align: center; font-size: 40px; color: #D32F2F; line-height: 1; padding: 6px 0; flex-shrink: 0; }
+    .bridge-note { text-align: center; font-size: 31px; color: #666666; line-height: 1.55; padding: 0 24px; flex-shrink: 0; }
   </style>
 </head>
 <body>
@@ -24,35 +24,35 @@
       <span class="serif">Zero2Agent • 导读</span>
       <span class="page-num serif">02</span>
     </div>
-    <div class="title serif">两条线，一起讲清楚</div>
-    <div class="subtitle">先看清 Prompt 为什么变，再看清今天该怎么摆</div>
+    <div class="title serif">为什么变，今天该怎么摆</div>
+    <div class="subtitle">先看主流 Agent 的三年演进，再把消息结构落进代码</div>
     <div class="content dual-flow">
       <div class="flow-row">
         <div class="flow-block">
           <div class="flow-tag mono">PART 1 · WHY</div>
-          <div class="flow-title serif">行业演化</div>
+          <div class="flow-title serif">Prompt 演进线</div>
           <ul class="flow-list">
-            <li>翻了 6 家 Agent 的 git 历史</li>
-            <li>2023→2026 时间线</li>
-            <li>该拆的拆出去，该短的变短</li>
+            <li>对照 6 款开源 Agent 的提交历史</li>
+            <li>梳理 2023→2026 的三次拆分</li>
+            <li>工具定义与动态环境逐步移出 System</li>
           </ul>
         </div>
         <div class="flow-block">
-          <div class="flow-tag mono">PART 2 · WHAT</div>
-          <div class="flow-title serif">结构化摆放</div>
+          <div class="flow-tag mono">PART 2 · HOW</div>
+          <div class="flow-title serif">消息摆放结构</div>
           <ul class="flow-list">
-            <li>System vs User 两大分块</li>
-            <li>Message List 全景栈</li>
-            <li>上下文安放 + Cache 分区</li>
+            <li>System 与 User 的职责分界</li>
+            <li>Message List 多轮增长全景</li>
+            <li>静态前缀吃缓存、动态后缀按轮刷新</li>
           </ul>
         </div>
       </div>
       <div class="arrow-bridge">↓</div>
-      <div class="bridge-note">演化到今天，做法很清楚：信息拆到对的通道里，<br>长 prompt 不解决问题</div>
+      <div class="bridge-note">核心变化不在于把提示词写得更长，<br>而在于把不同生命周期的信息放进对应的通道。</div>
     </div>
     <div class="summary">
       <div class="summary-mark serif">"</div>
-      <div class="summary-text serif">看懂 Prompt 怎么变，就知道今天该怎么摆</div>
+      <div class="summary-text serif">看懂为什么拆分，就能明白每条信息该放进哪个位置。</div>
     </div>
   </div>
 </div>

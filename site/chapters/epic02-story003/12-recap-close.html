@@ -8,7 +8,7 @@
   <style>
     .title { font-size: 46px; }
     .recap { list-style: none; margin: 4px 0 26px; padding: 0; }
-    .recap li { position: relative; padding-left: 44px; margin-bottom: 16px; font-size: 29px; line-height: 1.5; color: #2B2B2B; }
+    .recap li { position: relative; padding-left: 44px; margin-bottom: 16px; font-size: 28px; line-height: 1.5; color: #2B2B2B; }
     .recap li .b { position: absolute; left: 0; top: -2px; font-family: 'Georgia', serif; font-size: 30px; font-weight: 700; color: #D32F2F; }
     .recap li b { color: #1A1A1A; font-weight: 800; }
   </style>
@@ -20,18 +20,18 @@
       <span class="serif">Zero2Agent • 收束</span>
       <span class="page-num serif">12</span>
     </div>
-    <div class="title serif">难的不是<br>写起进程的代码</div>
-    <div class="subtitle">难的是下面这五件事怎么配合</div>
+    <div class="title serif">回顾 terminal 工具的<br>五项工程设计</div>
+    <div class="subtitle">起进程只需 20 行，真正的壁垒在于下面这五条边界契约</div>
     <div class="content prose">
-      <p class="p">写「起一个进程」的代码不多。代码多出来，多半是在处理：<span class="hl">外面程序打出来的字，怎么安全地给 Agent 看</span>。</p>
+      <p class="p">把外部进程安全接进 Agent 循环，靠的是五项环环相扣的机制：<span class="hl">既保住观测信息，又不让失控进程拖垮上下文与宿主</span>。</p>
       <ul class="recap">
-        <li><span class="b">②</span> 把结果写成模型能读的一段<b>字</b>；</li>
-        <li><span class="b">③</span> 输出太长就存文件，只给<b>路径</b>；</li>
-        <li><span class="b">①</span> 跑太久不自动杀，让人<b>取消或转后台</b>；</li>
-        <li><span class="b">④</span> 把跑命令的<b>环境</b>设对；</li>
-        <li><span class="b">⑤</span> 后台还在跑的命令，<b>记下来并收尾</b>。</li>
+        <li><span class="b">①</span> <b>五态结构化回执</b>：统一 <code>Exit code</code> / <code>Status</code> 头与带随机 ID 的输出边界；</li>
+        <li><span class="b">②</span> <b>超长输出落盘不截断</b>：超预算时转存临时文件，复用 <code>grep_search / read_file</code> 按需检索；</li>
+        <li><span class="b">③</span> <b>取消与转后台</b>：用 <code>Ctrl-X</code> 取消、满 10 秒 <code>Ctrl-S</code> 转后台替代一刀切超时强杀；</li>
+        <li><span class="b">④</span> <b>环境双向治理</b>：从登录 Shell 采集 <code>PATH</code> 对齐能力，同时关闭分页与弹窗防卡死；</li>
+        <li><span class="b">⑤</span> <b>进程三道收尾防线</b>：覆盖正常退出询问、宿主 <code>SIGKILL</code> 看门狗与 2 秒管道超时收束。</li>
       </ul>
-      <div class="callout">重点不是多做一个 API。重点是<b>想清楚每条规则</b>。这是这课想让你记住的。</div>
+      <div class="callout">但是，如果一条命令<b>必须由人实时输入密码、按键确认或交互操作</b>怎么办？这就是下一课要解决的问题。</div>
     </div>
   </div>
 </div>

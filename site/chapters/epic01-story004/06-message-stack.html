@@ -13,38 +13,38 @@
       <span class="serif">Zero2Agent • 结构</span>
       <span class="page-num serif">06</span>
     </div>
-    <div class="title serif">Message List 全景栈</div>
-    <div class="subtitle">运行时真正送进模型的，是一串有序消息</div>
+    <div class="title serif">一次模型请求的全景栈</div>
+    <div class="subtitle">模型接口本身无状态，每次调用都发送顶层 System 与增长中的消息列表</div>
 
     <div class="content stack">
       <div class="layer">
+        <div class="layer-label mono">TOP FIELD</div>
+        <div class="layer-title mono">system（+ tools）</div>
+        <div class="layer-desc">身份、规则、工具策略与 Schema — 跨轮保持不变，每次请求作为固定前缀发送</div>
+      </div>
+      <div class="connector">▼</div>
+      <div class="layer">
         <div class="layer-label mono">MSG 01</div>
-        <div class="layer-title mono">system</div>
-        <div class="layer-desc">身份、规则、工具策略 — 通常每 session 只发一次</div>
-      </div>
-      <div class="connector">▼</div>
-      <div class="layer">
-        <div class="layer-label mono">MSG 02</div>
         <div class="layer-title mono">user</div>
-        <div class="layer-desc">本轮任务 + runtime context（文件、选中代码、AGENTS.md 等）</div>
+        <div class="layer-desc">本轮任务 <code>&lt;user_task&gt;</code> + 运行时上下文 <code>&lt;runtime_context&gt;</code></div>
       </div>
       <div class="connector">▼</div>
       <div class="layer">
-        <div class="layer-label mono">MSG 03</div>
-        <div class="layer-title mono">assistant → tool → tool_result</div>
-        <div class="layer-desc">模型决策调用工具，结果以 tool 消息插回列表</div>
+        <div class="layer-label mono">MSG 02–03</div>
+        <div class="layer-title mono">assistant (tool_use) → user (tool_result)</div>
+        <div class="layer-desc">模型发出 <code>tool_use</code> 调用，宿主执行后把 <code>tool_result</code> 内容块追加回消息列表</div>
       </div>
       <div class="connector">▼</div>
       <div class="layer">
         <div class="layer-label mono">MSG 04</div>
-        <div class="layer-title mono">assistant（续）</div>
-        <div class="layer-desc">读完 tool 结果后继续推理，直到给出最终回复</div>
+        <div class="layer-title mono">assistant（继续判断或结束）</div>
+        <div class="layer-desc">基于工具返回的新证据继续推理，直到 <code>end_turn</code> 给出最终回复</div>
       </div>
     </div>
 
     <div class="summary">
       <div class="summary-mark serif">"</div>
-      <div class="summary-text serif">送进模型的，是一串<em>会增长的消息列表</em></div>
+      <div class="summary-text serif">每次发给模型的，是<em>固定不变的顶层前缀</em>加上<em>不断追加的消息列表</em>。</div>
     </div>
   </div>
 </div>

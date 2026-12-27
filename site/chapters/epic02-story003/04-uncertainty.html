@@ -14,25 +14,25 @@
 <div class="page">
   <div class="doc">
     <div class="header">
-      <span class="serif">Zero2Agent • 前逻辑</span>
+      <span class="serif">Zero2Agent • 核心挑战</span>
       <span class="page-num serif">04</span>
     </div>
-    <div class="title serif">外面跑的程序<br>事先不知道会怎样</div>
-    <div class="subtitle">不知道要跑多久、会打出多少字、会不会一直不停</div>
+    <div class="title serif">外部程序带来的<br>三大不确定性</div>
+    <div class="subtitle">耗时未知、输出体量未知、退出后是否残留子进程未知</div>
     <div class="content prose">
-      <p class="p">前 7 个工具：调一次、马上返回、马上结束。调用前你就知道会拿到什么。terminal 不一样。</p>
+      <p class="p">前 7 个文件工具都是确定性的：调用即执行、毫秒级返回、返回即彻底结束。但启动一个外部 Shell 进程完全不同：</p>
       <div class="duo">
         <div class="cell muted">
-          <div class="name">read_file</div>
-          <div class="d">读多少、要多久、读完就停。调用前你就知道。</div>
+          <div class="name">read_file("src/index.ts")</div>
+          <div class="d">文件大小已知、瞬间读完返回、不产生任何后台残留进程。</div>
         </div>
         <div class="cell">
           <div class="name">terminal("npm run dev")</div>
-          <div class="d">会打出多少字？要跑多久？跑完后进程还在吗？都不知道。</div>
+          <div class="d">可能一次吐出几万行日志，可能持续监听端口不退出，也可能派生出多个子进程。</div>
         </div>
       </div>
-      <div class="callout">写「起一个进程」的代码不多。难的是：<b>程序打出来的字，哪些要给 Agent 看，哪些不要给</b>。这一课主要讲这个。</div>
-      <p class="p">做简单 demo 可以先不管。<span class="hl">要做正经产品</span>，这些问题都要想清楚。</p>
+      <div class="callout">在 Node.js 里调用 <code>spawn('bash', ['-c', cmd])</code> 只需 20 行代码；<b>真正的工程工作，是替模型兜住外部进程的失控风险</b>。</div>
+      <p class="p">如果直接把原始进程输出裸塞给模型，轻则撑爆上下文窗口，重则因为交互等待或管道未关导致整个 Agent 永久挂死。</p>
     </div>
   </div>
 </div>

@@ -55,7 +55,7 @@
     },
     {
       "file": "06-modes.html",
-      "title": "先选默认模式，再处理例外规则",
+      "title": "先选默认模式，再叠加上层例外规则",
       "number": 6,
       "sources": [
         "C02"
@@ -63,7 +63,7 @@
     },
     {
       "file": "07-rule-order.html",
-      "title": "两条规则都命中，该听哪一条？",
+      "title": "两条规则同时命中，到底听哪一条？",
       "number": 7,
       "sources": [
         "C02"
@@ -71,7 +71,7 @@
     },
     {
       "file": "08-exact-match.html",
-      "title": "允许 git status，不等于允许后面的命令",
+      "title": "允许 git status，不等于允许顺带执行别的命令",
       "number": 8,
       "sources": [
         "C02",
@@ -108,7 +108,7 @@
     },
     {
       "file": "12-paths.html",
-      "title": "你批准的路径，执行时还在原地吗？",
+      "title": "你批准的路径，执行那一刻还指向原地吗？",
       "number": 12,
       "sources": [
         "C07",

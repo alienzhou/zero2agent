@@ -7,88 +7,24 @@
     body { background: #1A1A1A; margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif; }
     .serif { font-family: 'Georgia', 'Songti SC', 'Noto Serif CJK SC', serif; }
     .page { width: 1080px; height: 1440px; background: #1A1A1A; display: flex; justify-content: center; align-items: center; overflow: hidden; position: relative; }
-
-    .doc {
-      width: 960px; height: 1300px; padding: 60px 80px 100px; display: flex; flex-direction: column;
-      box-sizing: border-box; position: relative; z-index: 10;
-    }
-
-    .header {
-      display: flex; justify-content: space-between; font-size: 20px; font-weight: bold;
-      letter-spacing: 2px; text-transform: uppercase; border-bottom: 1px solid rgba(255,255,255,0.2);
-      padding-bottom: 20px; margin-bottom: 50px; color: #888888;
-    }
+    .doc { width: 960px; height: 1300px; padding: 60px 80px 80px; display: flex; flex-direction: column; box-sizing: border-box; position: relative; z-index: 10; }
+    .header { display: flex; justify-content: space-between; font-size: 20px; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 20px; margin-bottom: 44px; color: #888888; }
     .page-num { color: #D32F2F; font-size: 24px; }
-
-    .title { font-size: 56px; font-weight: 900; line-height: 1.3; color: #F4F1EA; margin-bottom: 50px; letter-spacing: -0.5px; }
-
-    /* 极深色代码黑盒对比区 */
-    .code-comparison {
-      display: flex;
-      flex-direction: column;
-      gap: 30px;
-      margin-bottom: 60px;
-    }
-
-    .code-box {
-      background: #000000;
-      border-radius: 6px;
-      overflow: hidden;
-      border: 1px solid #333333;
-    }
-
-    .box-header {
-      background: #222222;
-      padding: 16px 20px;
-      font-family: ui-monospace, SFMono-Regular, monospace;
-      color: #AAAAAA;
-      font-size: 18px;
-      border-bottom: 1px solid #000;
-      display: flex;
-      justify-content: space-between;
-    }
+    .title { font-size: 52px; font-weight: 900; line-height: 1.28; color: #F4F1EA; margin-bottom: 40px; letter-spacing: -0.5px; }
+    .code-comparison { display: flex; flex-direction: column; gap: 28px; margin-bottom: 44px; }
+    .code-box { background: #000000; border-radius: 6px; overflow: hidden; border: 1px solid #333333; }
+    .box-header { background: #222222; padding: 16px 20px; font-family: ui-monospace, SFMono-Regular, monospace; color: #AAAAAA; font-size: 18px; border-bottom: 1px solid #000; display: flex; justify-content: space-between; }
     .badge { color: #D32F2F; font-weight: bold; border: 1px solid #D32F2F; padding: 2px 10px; border-radius: 4px; }
-
-    .box-content {
-      padding: 30px 24px;
-      font-family: ui-monospace, SFMono-Regular, monospace;
-      font-size: 22px;
-      line-height: 1.8;
-      color: #CCCCCC;
-    }
-
-    .line-dirty {
-      color: #555555;
-      text-decoration: line-through;
-      margin-bottom: 12px;
-    }
+    .box-content { padding: 26px 24px; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 22px; line-height: 1.75; color: #CCCCCC; }
+    .line-dirty { color: #666666; text-decoration: line-through; margin-bottom: 12px; }
     .line-dirty::before { content: '❌ 误命中: '; font-size: 18px; }
-
-    .line-hit {
-      background: rgba(211, 47, 47, 0.2);
-      color: #F4F1EA;
-      border-left: 4px solid #D32F2F;
-      padding-left: 12px;
-      margin: 12px 0;
-      margin-left: -4px;
-    }
-    .line-hit::before { content: '✅ 精确点: '; font-size: 18px; color: #D32F2F; }
-
-    .conclusion {
-      font-size: 26px;
-      color: #CCCCCC;
-      line-height: 1.6;
-      border-left: 4px solid #555555;
-      padding-left: 24px;
-    }
+    .line-hit { background: rgba(211, 47, 47, 0.2); color: #F4F1EA; border-left: 4px solid #D32F2F; padding-left: 12px; margin: 12px 0; margin-left: -4px; }
+    .line-hit::before { content: '✅ 真实调用: '; font-size: 18px; color: #D32F2F; }
+    .conclusion { font-size: 24px; color: #CCCCCC; line-height: 1.6; border-left: 4px solid #555555; padding-left: 24px; }
     .conclusion span { color: #F4F1EA; font-weight: bold; }
-
-    .summary {
-      margin-top: auto; border-top: 4px solid #333333; padding-top: 32px;
-      display: flex; gap: 24px; align-items: flex-start;
-    }
+    .summary { margin-top: auto; border-top: 4px solid #333333; padding-top: 28px; display: flex; gap: 24px; align-items: flex-start; }
     .summary-mark { font-size: 48px; color: #D32F2F; line-height: 1; margin-top: -4px; }
-    .summary-text { font-size: 30px; font-weight: bold; color: #F4F1EA; letter-spacing: 1px; line-height: 1.4; }
+    .summary-text { font-size: 29px; font-weight: bold; color: #F4F1EA; letter-spacing: 0.5px; line-height: 1.4; }
   </style>
 </head>
 <body>
@@ -99,14 +35,13 @@
       <span class="page-num serif">15</span>
     </div>
 
-    <div class="title serif">感受下 AST Grep：</div>
+    <div class="title serif">直观对比：纯文本正则 vs AST 模式</div>
 
     <div class="code-comparison">
-      <!-- 传统文本搜索 -->
       <div class="code-box">
         <div class="box-header">
           <span>rg "console\.log\(.*\)"</span>
-          <span style="color: #666;">传统纯文本模式</span>
+          <span style="color: #888;">纯文本正则匹配</span>
         </div>
         <div class="box-content">
           <div class="line-dirty">// please do not use console.log(data) here</div>
@@ -115,11 +50,10 @@
         </div>
       </div>
 
-      <!-- AST 语法结构搜索 -->
       <div class="code-box">
         <div class="box-header">
           <span>sg -p "console.log($ARG)"</span>
-          <span class="badge">抽象语法树 (AST) 模式</span>
+          <span class="badge">抽象语法树（AST）模式</span>
         </div>
         <div class="box-content">
           <div class="line-hit" style="margin: 0;">console.log(fetchData());</div>
@@ -128,7 +62,12 @@
     </div>
 
     <div class="conclusion">
-      在我们内部的一些特定场景下，结合语法信息（AST、LSP）的工具可能会有更高效的表现，尤其是对调用链有强感知需求的场景。
+      当任务需要<span>精确查找函数调用、接口实现或批量重构代码结构</span>时，结合 AST 或 LSP（语言服务器协议）能过滤掉大量非代码噪音。
+    </div>
+
+    <div class="summary">
+      <div class="summary-mark serif">"</div>
+      <div class="summary-text serif">通用定位先用 ripgrep，结构化重构再引入 AST 与 LSP。</div>
     </div>
   </div>
 </div>

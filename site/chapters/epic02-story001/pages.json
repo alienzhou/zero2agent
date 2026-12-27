@@ -5,7 +5,7 @@
   "pages": [
     {
       "file": "01-cover.html",
-      "title": "让 Agent 能写也能删",
+      "title": "写文件与工具接口",
       "number": 1
     },
     {
@@ -20,27 +20,27 @@
     },
     {
       "file": "04-interface-language.html",
-      "title": "接口就是行动语言",
+      "title": "工具接口就是模型的行动语言",
       "number": 4
     },
     {
       "file": "05-granularity.html",
-      "title": "工具粒度怎样影响模型",
+      "title": "工具粒度缺一块，模型就会绕远路",
       "number": 5
     },
     {
       "file": "06-coevolution.html",
-      "title": "写入格式与成功率",
+      "title": "参数格式与边界，直接决定成功率",
       "number": 6
     },
     {
       "file": "07-receipt.html",
-      "title": "回执是模型的观测窗口",
+      "title": "回执是模型唯一的观测窗口",
       "number": 7
     },
     {
       "file": "08-cta.html",
-      "title": "源码与跟练",
+      "title": "源码复现与下一课",
       "number": 8
     }
   ]

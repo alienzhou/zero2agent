@@ -8,8 +8,7 @@
   <style>
     .title { font-size: 46px; margin-bottom: 10px; }
     .subtitle { font-size: 28px; margin-bottom: 20px; }
-    .summary-text { font-size: 32px; }
-    /* 时间线页内容较密，收紧步距与卡片内边距，避免压到底部金句 */
+    .summary-text { font-size: 31px; }
     .tl-step { margin-bottom: 10px; }
     .tl-card { padding: 14px 22px; }
   </style>
@@ -21,8 +20,8 @@
       <span class="serif">Zero2Agent • 时间线</span>
       <span class="page-num serif">03</span>
     </div>
-    <div class="title serif">2023–2024：从泥球到分层</div>
-    <div class="subtitle">早期 Coding Agent 的 Prompt，往往是一坨什么都往里塞的字符串</div>
+    <div class="title serif">2023–2024：从单段大字符串走向分层</div>
+    <div class="subtitle">早期 Coding Agent 常把身份、工具格式和当前文件全拼在一段话里</div>
 
     <div class="content timeline">
       <div class="tl-step">
@@ -30,8 +29,8 @@
         <div class="tl-node"></div>
         <div class="tl-card">
           <div class="tl-label mono">ERA 1 · START</div>
-          <div class="tl-event">单字符串 Prompt</div>
-          <div class="tl-desc">身份、格式要求、工作流程全写在一起</div>
+          <div class="tl-event">单字符串拼接</div>
+          <div class="tl-desc">角色设定、输出格式、工作流与环境信息全部塞进同一段文本</div>
           <div class="tl-product mono">→ Aider 早期 main_system</div>
         </div>
       </div>
@@ -40,8 +39,8 @@
         <div class="tl-node"></div>
         <div class="tl-card">
           <div class="tl-label mono">SPLIT 01</div>
-          <div class="tl-event">第一次职责拆分</div>
-          <div class="tl-desc">main_system 管身份与规则，system_reminder 管格式提醒</div>
+          <div class="tl-event">规则与尾部提醒拆分</div>
+          <div class="tl-desc"><code>main_system</code> 放顶层规则，<code>system_reminder</code> 放在消息尾部防遗忘</div>
           <div class="tl-product mono">→ Aider system_reminder</div>
         </div>
       </div>
@@ -50,9 +49,9 @@
         <div class="tl-node"></div>
         <div class="tl-card">
           <div class="tl-label mono">SPLIT 02</div>
-          <div class="tl-event">工具描述外移</div>
-          <div class="tl-desc">参数说明移进 tool schema，System 只留策略</div>
-          <div class="tl-product mono">→ function calling 时代</div>
+          <div class="tl-event">工具参数移入 Tool Schema</div>
+          <div class="tl-desc">原生 Tool Use 普及，参数结构交给独立 JSON Schema，System 只写调用策略</div>
+          <div class="tl-product mono">→ 原生 Tool Use / Function Calling</div>
         </div>
       </div>
       <div class="tl-step">
@@ -60,16 +59,16 @@
         <div class="tl-node"></div>
         <div class="tl-card">
           <div class="tl-label mono">CHANNEL</div>
-          <div class="tl-event">动态信息独立通道</div>
-          <div class="tl-desc">cwd、AGENTS.md 等不再塞进 base prompt</div>
-          <div class="tl-product mono">→ runtime context 分化</div>
+          <div class="tl-event">运行时环境改走独立通道</div>
+          <div class="tl-desc">工作目录 <code>cwd</code>、打开文件等频繁变动的信息不再改写固定 System</div>
+          <div class="tl-product mono">→ Runtime Context 独立注入</div>
         </div>
       </div>
     </div>
 
     <div class="summary">
       <div class="summary-mark serif">"</div>
-      <div class="summary-text serif">信息拆到对的通道里，prompt 不必越写越长</div>
+      <div class="summary-text serif">把工具定义和动态环境拆出去，System Prompt 才能保持稳定。</div>
     </div>
   </div>
 </div>

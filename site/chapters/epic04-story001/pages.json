@@ -21,7 +21,7 @@
     },
     {
       "file": "02-written-before-failure.html",
-      "title": "文件写好了，500 出现在下一步",
+      "title": "文件已经写好了，HTTP 500 出现在下一步",
       "number": 2,
       "sources": [
         "T01",
@@ -30,7 +30,7 @@
     },
     {
       "file": "03-three-failures.html",
-      "title": "选错恢复位置，就可能重复副作用",
+      "title": "选错恢复起点，就会把副作用再跑一遍",
       "number": 3,
       "sources": [
         "S01",
@@ -40,7 +40,7 @@
     },
     {
       "file": "04-error-matrix.html",
-      "title": "看到失败，先看状态与异常类型",
+      "title": "看到请求报错，先分清能不能靠重试恢复",
       "number": 4,
       "sources": [
         "R01",
@@ -50,7 +50,7 @@
     },
     {
       "file": "05-one-retry-owner.html",
-      "title": "外层重试 × SDK 重试，次数会相乘",
+      "title": "如果外层和 SDK 各自重试，总请求次数会相乘放大",
       "number": 5,
       "sources": [
         "R01",
@@ -60,7 +60,7 @@
     },
     {
       "file": "06-attempt-identity.html",
-      "title": "逻辑请求没变，每次传输各有身份",
+      "title": "同一个逻辑请求下面，每次传输尝试都有独立 ID",
       "number": 6,
       "sources": [
         "S05",
@@ -99,7 +99,7 @@
     },
     {
       "file": "10-stream-end.html",
-      "title": "参数看起来完整，工具也不能马上执行",
+      "title": "JSON 参数看起来已经闭合，工具也不能马上执行",
       "number": 10,
       "sources": [
         "S03",
@@ -108,7 +108,7 @@
     },
     {
       "file": "11-tool-correction.html",
-      "title": "失败参数不重放，修正参数才是新调用",
+      "title": "失败的工具参数不会重放，修正参数后算一次全新的调用",
       "number": 11,
       "sources": [
         "S03",
@@ -117,7 +117,7 @@
     },
     {
       "file": "12-approval.html",
-      "title": "拒绝一次，不该反复弹窗求批准",
+      "title": "用户已经拒绝一次，就不该拿同一套参数反复弹窗",
       "number": 12,
       "sources": [
         "S01",
@@ -127,7 +127,7 @@
     },
     {
       "file": "13-budgets.html",
-      "title": "四种消耗，分别计数",
+      "title": "四把独立标尺，管住一轮对话的最大消耗",
       "number": 13,
       "sources": [
         "S01",
@@ -137,7 +137,7 @@
     },
     {
       "file": "14-batch-pairing.html",
-      "title": "只剩一个工具额度，三个调用怎样收尾？",
+      "title": "只剩最后 1 次工具额度，同批提出的 3 个调用怎样收尾？",
       "number": 14,
       "sources": [
         "S03",
@@ -146,7 +146,7 @@
     },
     {
       "file": "15-native-outcomes.html",
-      "title": "命令没写 Error:，退出 7 仍然是失败",
+      "title": "命令一句话没打印，退出码 7 依然代表执行失败",
       "number": 15,
       "sources": [
         "S03",

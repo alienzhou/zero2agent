@@ -2,10 +2,10 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=1080"><title>Zero2Agent S004 · 10 · 原命令退出了，子进程也一定结束了吗？</title><link rel="stylesheet" href="course.css"></head>
 <body><article class="sheet lesson " data-page="10" data-sources="C12">
 <header class="page-header" data-block><span>Zero2Agent · 清理的原因</span><span class="page-number">10</span></header>
-<div class="heading" data-block><h1>原命令退出了，<br>子进程也一定结束了吗？</h1><p class="deck">脚本打印 done，不代表所有工作都结束</p></div><div class="content">
+<div class="heading" data-block><h1>顶层命令退出了，<br>它派生的子进程也结束了吗？</h1><p class="deck">脚本打印出 done，不代表后台子进程已经退出</p></div><div class="content">
 
-<div class="terminal" data-block><div class="console-label">脚本关系示例 · &amp; 让 sleep 在后台运行</div><pre>sleep 30 &amp;
+<div class="terminal" data-block><div class="console-label">常见场景 · &amp; 把 sleep 放到后台后脚本立即走完</div><pre>sleep 30 &amp;
 echo done</pre></div>
-<div class="process-story" data-block><p class="overline">打印 done 的这一刻 · 后台进程关系示意</p><div class="process-line"><span class="process-name">脚本</span><span class="process-state">不等 sleep，先走到末尾</span></div><div class="descendant-line"><span>└─ sleep 30</span><strong>仍可能没结束</strong></div></div>
-<div class="cleanup-scope"><section data-block><h2>如果只盯着原命令的退出码</h2><p data-prose>你可能漏掉仍在工作的后代。本课在正常退出与中止时，都清理原进程组和已观察、可核对身份的后代。</p></section><section data-block><h2>有意脱离跟踪的进程呢？</h2><p data-prose>未观察到就脱组、改挂父进程的后代，不能保证回收。宿主被强杀、断电也不在保证内；这不是沙箱。</p></section></div>
+<div class="process-story" data-block><p class="overline">当屏幕打印 done、顶层脚本退出的那一刻</p><div class="process-line"><span class="process-name">顶层脚本</span><span class="process-state">不等后台任务，自己先退出</span></div><div class="descendant-line"><span>└─ sleep 30（后代进程）</span><strong>仍在后台运行</strong></div></div>
+<div class="cleanup-scope"><section data-block><h2>为什么不能只看顶层命令退出？</h2><p data-prose>如果只等顶层进程结束就收工，后台派生出的子进程会继续残留。因此本课在正常结束与 <code>Ctrl-]</code> 中止时，都会一并清理原进程组以及运行期已记录、身份核对通过的后代进程。</p></section><section data-block><h2>清理机制的真实边界</h2><p data-prose>若某个孙进程在被扫描到之前就已主动脱离进程组并改挂父进程，或者宿主自身遭遇断电 / <code>SIGKILL</code>，则无法保证 100% 回收。进程组清理不是操作系统级沙箱。</p></section></div>
 </div></article></body></html>

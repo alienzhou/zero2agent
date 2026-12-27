@@ -28,7 +28,7 @@
     },
     {
       "file": "03-layout.html",
-      "title": "一块终端，同时回答四个问题",
+      "title": "一块终端屏幕，同时回答四个问题",
       "number": 3,
       "sources": [
         "C01",
@@ -37,7 +37,7 @@
     },
     {
       "file": "04-products.html",
-      "title": "借鉴交互原则，不照搬一套快捷键",
+      "title": "借鉴成熟的交互原则，而不是照搬一套快捷键",
       "number": 4,
       "sources": [
         "R01",
@@ -49,7 +49,7 @@
     },
     {
       "file": "05-channels.html",
-      "title": "屏幕收到的是事实，用户发出的是决定",
+      "title": "屏幕收到的是单向事实，用户发出的是反向控制",
       "number": 5,
       "sources": [
         "C02",
@@ -58,7 +58,7 @@
     },
     {
       "file": "06-identity.html",
-      "title": "别用工具名称，去更新一张工具卡",
+      "title": "别拿工具名称，去更新屏幕上的工具卡",
       "number": 6,
       "sources": [
         "C02",
@@ -67,7 +67,7 @@
     },
     {
       "file": "07-turn-state.html",
-      "title": "一次运行，会多次回到模型请求",
+      "title": "一次用户提问里，会多次往返于模型与工具之间",
       "number": 7,
       "sources": [
         "C02",
@@ -76,7 +76,7 @@
     },
     {
       "file": "08-tool-state.html",
-      "title": "审批等待期间，工具还没有运行",
+      "title": "等待审批期间，工具还没有真正启动",
       "number": 8,
       "sources": [
         "C02",
@@ -85,7 +85,7 @@
     },
     {
       "file": "09-approval.html",
-      "title": "确认的是这次调用，不是同名工具的所有操作",
+      "title": "你在弹层里确认的是这一次调用，而不是给同名工具开绿灯",
       "number": 9,
       "sources": [
         "C03",
@@ -95,7 +95,7 @@
     },
     {
       "file": "10-focus.html",
-      "title": "同一个 stdin，同一时刻只给一个接收者",
+      "title": "同一个 stdin 键盘流，同一时刻只交给一个接收者",
       "number": 10,
       "sources": [
         "C04",
@@ -106,7 +106,7 @@
     },
     {
       "file": "11-cancel.html",
-      "title": "按下取消，先收尾，再开放下一轮",
+      "title": "按下取消之后，先等在途工作收尾，再开放下一轮",
       "number": 11,
       "sources": [
         "C02",
@@ -116,7 +116,7 @@
     },
     {
       "file": "12-evidence.html",
-      "title": "停止后续操作，不抹掉已经发生的结果",
+      "title": "取消会拦住后续未开始的动作，但不会抹掉已经落盘的结果",
       "number": 12,
       "sources": [
         "C02",
@@ -126,7 +126,7 @@
     },
     {
       "file": "13-draft.html",
-      "title": "Agent 工作时，你可以继续写下一条",
+      "title": "Agent 忙着干活时，你可以先构思下一句话",
       "number": 13,
       "sources": [
         "C04",
@@ -136,7 +136,7 @@
     },
     {
       "file": "14-input.html",
-      "title": "粘贴三行，不应该发送三次",
+      "title": "一次性粘贴三行代码，不应该被当成连发三条消息",
       "number": 14,
       "sources": [
         "C04",
@@ -145,7 +145,7 @@
     },
     {
       "file": "15-details.html",
-      "title": "默认看摘要，需要时再展开证据",
+      "title": "主界面默认保持清爽摘要，需要核对时按 Ctrl-O 展开详情",
       "number": 15,
       "sources": [
         "C04",
@@ -155,7 +155,7 @@
     },
     {
       "file": "16-handoff.html",
-      "title": "交给人操作时，TUI 先让出键盘和屏幕",
+      "title": "把终端交给人操作时，TUI 必须彻底让出键盘和屏幕",
       "number": 16,
       "sources": [
         "C05",
@@ -164,7 +164,7 @@
     },
     {
       "file": "17-practice.html",
-      "title": "拒绝一次，批准一次，再取消一次等待",
+      "title": "先拒绝一次、再批准一次，最后在等待中测试草稿与取消",
       "number": 17,
       "sources": [
         "C07"
@@ -172,7 +172,7 @@
     },
     {
       "file": "18-next.html",
-      "title": "把执行过程，变成可以持续使用的产品",
+      "title": "让运行事实、可见界面与用户控制，在终端里连成闭环",
       "number": 18,
       "sources": [
         "C01",

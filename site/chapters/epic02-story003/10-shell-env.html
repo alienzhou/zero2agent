@@ -20,27 +20,27 @@
       <span class="serif">Zero2Agent • 核心机制 · 执行环境</span>
       <span class="page-num serif">10</span>
     </div>
-    <div class="title serif">跑命令的环境<br>要和你电脑上一致</div>
-    <div class="subtitle">还要关掉会卡住界面的那种交互</div>
+    <div class="title serif">子进程环境设置：<br>能力要对齐，阻塞交互要关掉</div>
+    <div class="subtitle">「和用户终端完全一样」是错的，这两类变量方向正好相反</div>
     <div class="content prose">
-      <p class="p">要做两件事，而且<span class="hl">方向不一样</span>：</p>
+      <p class="p">为 <code>terminal</code> 准备环境变量时，必须按相反方向处理两件事：</p>
       <div class="duo">
         <div class="cell">
           <div class="dir">↑</div>
           <div>
-            <div class="t">要一样的</div>
-            <div class="d">PATH 等要和你的 shell 一样，不然命令找不到。启动时用你的登录 shell 读一次 PATH 存起来。读失败就在返回的字里提醒一句。</div>
+            <div class="t">工具链能力：必须与你的登录 Shell 对齐</div>
+            <div class="d">启动时拉起一次登录 Shell 采集 <code>PATH</code> 与版本管理器（nvm / fnm / pnpm）路径并缓存，防止出现「你终端里有 <code>pnpm</code>、Agent 里报 command not found」。采集失败时在回执中明确提示。</div>
           </div>
         </div>
         <div class="cell">
           <div class="dir">↓</div>
           <div>
-            <div class="t">要改掉的</div>
-            <div class="d">关掉分页、关掉弹编辑器、关掉等你输入。这样 git 不会开翻页，程序也不会停在那里等你打字。</div>
+            <div class="t">交互与分页呈现：必须定向覆盖关闭</div>
+            <div class="d">显式注入 <code>TERM=dumb</code>、<code>PAGER=cat</code>、<code>GIT_EDITOR=true</code>、<code>GIT_TERMINAL_PROMPT=0</code>，防止 <code>git diff</code> 打开翻页器或弹窗等待输入而挂死管道。</div>
           </div>
         </div>
       </div>
-      <div class="callout">命令<b>找不到</b>：多半是 PATH 没设对。界面<b>一直滚或卡住</b>：多半是交互没关掉。</div>
+      <div class="callout">排查口诀：报 <b>command not found</b> 先查登录 Shell 的 <code>PATH</code> 采集；命令<b>无输出一直挂起</b>先查交互与分页变量是否已关闭。</div>
     </div>
   </div>
 </div>

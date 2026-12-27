@@ -1,0 +1,54 @@
+/* First-lesson diagrams keep their 1080 × 1440 export size; the reader scales the frame. */
+:root { --paper:#f4f1ea; --ink:#202622; --muted:#596057; --line:#c9cdc2; --accent:#b53830; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; }
+.sheet { width:1080px; height:1440px; padding:58px 64px; display:flex; flex-direction:column; gap:24px; overflow:hidden; }
+.page-header { display:flex; justify-content:space-between; align-items:center; padding-bottom:16px; border-bottom:1px solid var(--line); font-size:22px; color:var(--muted); flex-shrink:0; }
+.page-number { color:var(--accent); font-family:ui-monospace,monospace; }
+h1,h2,p { margin:0; }
+h1 { font:700 56px/1.28 Georgia,'Songti SC',serif; letter-spacing:-1px; }
+h2 { font-size:33px; line-height:1.4; }
+p,li { font-size:28px; line-height:1.62; }
+.deck { color:var(--muted); font-size:27px; }
+.body { display:flex; flex-direction:column; gap:22px; flex:1; min-height:0; }
+.card { background:#fffef9; border:1px solid var(--line); padding:24px 28px; }
+.card h2 { margin-bottom:10px; }
+.accent { color:var(--accent); }
+.kicker { font-size:22px; color:var(--muted); margin-bottom:10px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+code,pre,.mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; }
+code { font-size:.87em; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; margin:0; background:#202622; color:var(--paper); padding:24px 26px; font-size:25px; line-height:1.65; }
+.note { font-size:25px; line-height:1.58; color:var(--muted); }
+.takeaway { border-top:3px solid var(--ink); padding-top:20px; font-size:31px; line-height:1.48; font-weight:650; flex-shrink:0; }
+.flow { display:flex; gap:16px; align-items:center; }
+.flow .card { flex:1; text-align:center; padding:24px 14px; font-size:28px; }
+.flow .card small { display:block; margin-top:10px; font-size:22px; color:var(--muted); }
+.flow-arrow { color:var(--accent); font-size:35px; }
+.return { text-align:center; padding:16px; border-bottom:1px dashed var(--line); font-size:26px; color:var(--accent); }
+.route { display:grid; grid-template-columns:95px 1fr; gap:20px; border-bottom:1px solid var(--line); padding:16px 0; }
+.route strong { font-size:29px; color:var(--accent); }
+.route h2 { margin-bottom:6px; }
+.route p { font-size:27px; }
+.cover { padding:50px; }
+.cover-frame { border:3px solid var(--ink); height:100%; padding:40px; display:flex; flex-direction:column; gap:26px; }
+.series-title { font-size:80px; white-space:nowrap; letter-spacing:-2px; }
+.series-title span { color:var(--accent); }
+.series-description { font-size:28px; color:var(--muted); }
+.lesson-title { font-size:49px; }
+.lesson-promise { font-size:29px; }
+.cover-hero { flex:1; border-top:1px solid var(--line); border-bottom:1px solid var(--line); display:flex; flex-direction:column; justify-content:center; gap:28px; }
+.cover-tags { display:flex; justify-content:space-between; font-size:23px; color:var(--muted); }
+.cover .card p { font-size:27px; }
+.cover .flow .card { font-size:25px; }
+.protocol { display:grid; grid-template-columns:200px 1fr; gap:20px; padding:15px 0; border-bottom:1px solid var(--line); }
+.protocol strong { font:600 25px/1.55 ui-monospace,monospace; color:var(--accent); }
+.protocol p { font-size:27px; }
+.dark { background:#202622; color:var(--paper); }
+.dark .deck,.dark .note,.dark .page-header { color:#c9cdc2; }
+.dark .takeaway { border-color:var(--line); }
+.dark .body { gap:16px; }
+.dark .card { color:var(--ink); padding:18px 24px; }
+.dark .card h2 { margin-bottom:6px; font-size:31px; }
+.dark .card p { font-size:26px; line-height:1.52; }
+.dark pre { border:1px solid #596057; padding:18px 22px; font-size:24px; line-height:1.55; }

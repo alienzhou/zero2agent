@@ -19,7 +19,7 @@
     },
     {
       "file": "02-incident.html",
-      "title": "文件已经改了，对话却停在上一轮",
+      "title": "磁盘上的文件已经改完了，会话快照却还停在上一轮",
       "number": 2,
       "sources": [
         "S01",
@@ -28,7 +28,7 @@
     },
     {
       "file": "04-timeline.html",
-      "title": "崩溃发生在哪一步，决定我们能说什么",
+      "title": "进程死在下面哪一步，决定了重启后我们能确知什么",
       "number": 3,
       "sources": [
         "S01",
@@ -38,7 +38,7 @@
     },
     {
       "file": "05-states.html",
-      "title": "未执行、已结算、未知，不要混成一个“失败”",
+      "title": "未执行、已结算、效果未知，绝不能笼统混成一个“失败”",
       "number": 4,
       "sources": [
         "S01",
@@ -47,7 +47,7 @@
     },
     {
       "file": "06-before.html",
-      "title": "保存失败时，新的副作用必须停下来",
+      "title": "一旦前置保存失败，新的工具副作用必须立即刹住",
       "number": 5,
       "sources": [
         "S01",
@@ -57,7 +57,7 @@
     },
     {
       "file": "07-receipt.html",
-      "title": "工具执行一次，回执随后进入恢复快照",
+      "title": "每跑完一个工具，立刻把真实回执发布进恢复快照",
       "number": 6,
       "sources": [
         "S01",
@@ -67,7 +67,7 @@
     },
     {
       "file": "09-batch.html",
-      "title": "第一项完成，不代表整批都可以重放",
+      "title": "同批第一个工具已完成，绝不能把整批从头重放一遍",
       "number": 7,
       "sources": [
         "S01",
@@ -76,7 +76,7 @@
     },
     {
       "file": "10-files.html",
-      "title": "看到文件存在，仍要判断它是谁改的",
+      "title": "看到磁盘上已有目标文件，仍要核对它是工具写的还是人改的",
       "number": 8,
       "sources": [
         "S03",
@@ -85,7 +85,7 @@
     },
     {
       "file": "11-shell.html",
-      "title": "未知命令的效果，需要人在现场核对",
+      "title": "中断的普通 Shell 命令效果未知，必须由人在现场核对后再续跑",
       "number": 9,
       "sources": [
         "D01",
@@ -94,7 +94,7 @@
     },
     {
       "file": "12-permissions.html",
-      "title": "昨天同意的写入，今天仍按当前策略判断",
+      "title": "昨天批准过的那次写入，今天续跑提出新调用仍按当前策略鉴权",
       "number": 10,
       "sources": [
         "S01",
@@ -104,7 +104,7 @@
     },
     {
       "file": "13-guards.html",
-      "title": "一次重启，不能把“未完成”变成完成",
+      "title": "一次进程重启，决不能把“尚未校验通过”洗白成“已完成”",
       "number": 11,
       "sources": [
         "S01",
@@ -114,7 +114,7 @@
     },
     {
       "file": "14-interface.html",
-      "title": "先看清楚，再明确开始下一轮",
+      "title": "先用 /recovery 看清中断账本，再用 /recovery continue 明确续跑",
       "number": 12,
       "sources": [
         "S05",
@@ -123,7 +123,7 @@
     },
     {
       "file": "16-storage.html",
-      "title": "容量满或数据损坏，必须明确停下来",
+      "title": "磁盘写满或最新快照损坏时，必须立刻停机报错",
       "number": 13,
       "sources": [
         "S02",
@@ -133,7 +133,7 @@
     },
     {
       "file": "17-practice.html",
-      "title": "一次命令，看见中断前后的两个进程",
+      "title": "一行命令启动两个真实进程，亲眼观察 SIGKILL 后的跨进程续跑",
       "number": 14,
       "sources": [
         "T02"

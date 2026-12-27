@@ -3,83 +3,57 @@
 <head>
   <meta name="viewport" content="width=1080">
   <meta charset="UTF-8">
+  <title>E01-S003 · 文件查找与工程验证</title>
   <style>
-    /* 封面：重度期刊风（只用于封面，视觉冲击力强） */
-    body { background: #F4F1EA; margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif; }
-    .serif { font-family: 'Georgia', 'Songti SC', 'Noto Serif CJK SC', serif; }
-    .page { width: 1080px; height: 1440px; background: #F4F1EA; display: flex; justify-content: center; align-items: center; overflow: hidden; }
-
-    .doc {
-      width: 980px; height: 1340px; padding: 60px; display: flex; flex-direction: column;
-      box-sizing: border-box; position: relative;
-      border: 3px solid #1A1A1A;
-      background: #F4F1EA;
-    }
-    .doc::after {
-      content: ''; position: absolute; top: 12px; left: 12px; right: 12px; bottom: 12px;
-      border: 1px solid #1A1A1A; pointer-events: none;
-    }
-
-    .issue-info {
-      display: flex; justify-content: space-between; font-size: 20px; font-weight: bold;
-      letter-spacing: 2px; text-transform: uppercase; border-bottom: 3px solid #1A1A1A;
-      padding-bottom: 20px; margin-bottom: 60px; color: #1A1A1A; z-index: 1;
-    }
-
-    .masthead { text-align: left; margin-bottom: 50px; z-index: 1; }
-    .main-title { font-weight: 900; line-height: 1; color: #1A1A1A; margin-bottom: 30px; }
-    .title-line1 { font-size: 56px; letter-spacing: 3px; margin-bottom: 10px; }
-    .title-line2 { font-size: 90px; letter-spacing: -1px; color: #D32F2F; margin-left: -4px; line-height: 1.1; }
-    .sub-title { font-size: 30px; font-weight: bold; color: #1A1A1A; background: #EBE8E0; padding: 16px 32px; display: inline-block; border-radius: 12px; border: 3px solid #1A1A1A; box-shadow: 8px 8px 0 #1A1A1A; }
-
-    .hero-area {
-      flex: 1; border: 3px solid #1A1A1A; margin-bottom: 50px; z-index: 1;
-      display: flex; flex-direction: column; justify-content: center; align-items: center;
-      background: repeating-linear-gradient(45deg, #EBE8E0, #EBE8E0 2px, #F4F1EA 2px, #F4F1EA 12px);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-badge {
-      background: #D32F2F; color: #FFFFFF; font-size: 38px; font-weight: bold;
-      padding: 24px 40px; border-radius: 20px; border: 3px solid #1A1A1A;
-      box-shadow: 12px 12px 0 #1A1A1A; transform: rotate(-5deg);
-      text-align: center; line-height: 1.4; letter-spacing: 2px;
-      position: relative;
-      z-index: 2;
-    }
-
-    .features { display: flex; justify-content: space-between; padding-top: 10px; padding-bottom: 10px; z-index: 1; }
-    .feature-item { font-size: 26px; font-weight: bold; color: #1A1A1A; display: flex; align-items: center; gap: 14px; }
-    .feature-item::before { content: ''; display: block; width: 16px; height: 16px; background: #D32F2F; border-radius: 50%; border: 3px solid #1A1A1A; }
+    :root { --paper:#f4f1ea; --ink:#202622; --muted:#596057; --line:#c9cdc2; --accent:#b53830; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif; }
+    .sheet { width:1080px; height:1440px; padding:50px; display:flex; flex-direction:column; overflow:hidden; }
+    .cover-frame { border:3px solid var(--ink); height:100%; padding:40px; display:flex; flex-direction:column; gap:26px; }
+    .page-header { display:flex; justify-content:space-between; align-items:center; padding-bottom:16px; border-bottom:1px solid var(--line); font-size:22px; color:var(--muted); flex-shrink:0; }
+    .page-number { color:var(--accent); font-family:ui-monospace,monospace; }
+    h1,h2,p { margin:0; }
+    .series-title { font:700 80px/1.22 Georgia,'Songti SC',serif; white-space:nowrap; letter-spacing:-2px; }
+    .series-title span { color:var(--accent); }
+    .series-description { font-size:28px; color:var(--muted); }
+    .lesson-title { font:700 49px/1.3 Georgia,'Songti SC',serif; }
+    .lesson-promise { font-size:29px; color:var(--ink); }
+    .cover-hero { flex:1; border-top:1px solid var(--line); border-bottom:1px solid var(--line); display:flex; flex-direction:column; justify-content:center; gap:24px; }
+    .tri-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .tool-box { background:#fffef9; border:1px solid var(--line); padding:22px 20px; }
+    .tool-box.active { border:2px solid var(--accent); background:#fffaf6; }
+    .tool-box code { display:block; font:700 25px/1.4 ui-monospace,monospace; color:var(--ink); margin-bottom:8px; }
+    .tool-box.active code { color:var(--accent); }
+    .tool-box p { font-size:23px; line-height:1.5; color:var(--muted); }
+    .card { background:#fffef9; border:1px solid var(--line); padding:24px 28px; }
+    .card h2 { font-size:30px; margin-bottom:8px; }
+    .card p { font-size:25px; line-height:1.56; color:#333; }
+    .note { font-size:24px; line-height:1.56; color:var(--muted); }
+    .cover-tags { display:flex; justify-content:space-between; font-size:23px; color:var(--muted); }
   </style>
 </head>
 <body>
-<div class="page">
-  <div class="doc">
-    <div class="issue-info">
-      <span>Zero2Agent</span>
-      <span style="color: #D32F2F;">Epic. 01 / Story 003</span>
-    </div>
-
-    <div class="masthead">
-      <div class="main-title serif">
-        <div class="title-line1">如何实现</div>
-        <div class="title-line2">AGENT<br>HARNESS (03)</div>
+<article class="sheet">
+  <div class="cover-frame">
+    <header class="page-header"><span>Zero2Agent · 能看，也能查</span><span class="page-number">E01-S003</span></header>
+    <h1 class="series-title">从零到一做 <span>Agent</span></h1>
+    <p class="series-description">亲手实现 Coding Agent · 开源实战课程</p>
+    <h2 class="lesson-title">文件查找与工程验证</h2>
+    <p class="lesson-promise">补齐按路径模式找文件的 find_files，并用实测数据选型、用日志排障。</p>
+    <div class="cover-hero">
+      <div class="tri-grid">
+        <div class="tool-box"><code>list_directory</code><p>看目录层级结构（S001）</p></div>
+        <div class="tool-box"><code>grep_search</code><p>按内容找行号坐标（S002）</p></div>
+        <div class="tool-box active"><code>find_files</code><p>按路径通配符找文件（本课）</p></div>
       </div>
-      <div class="sub-title serif">开源的免费实战课</div>
+      <div class="card">
+        <h2>不只是多写一个工具，而是练熟两项工程方法</h2>
+        <p>1. <strong>Benchmark 选型</strong>：用同一棵文件树实测 4 种候选方案，靠数据做取舍。<br>2. <strong>假设驱动 Debug</strong>：先提假设、动态埋日志，复现拿到证据后再改代码。</p>
+      </div>
+      <p class="note">至此，Agent 的只读探索四件套（列目录、读文件、搜内容、找文件名）全部就位。</p>
     </div>
-
-    <div class="hero-area">
-      <div class="hero-badge serif">第三节：文件搜索与<br>Vibe Coding 实践</div>
-    </div>
-
-    <div class="features">
-      <div class="feature-item">工程实战</div>
-      <div class="feature-item">真实经验</div>
-      <div class="feature-item">开源项目</div>
-    </div>
+    <div class="cover-tags"><span>find_files 实现</span><span>实测 Benchmark</span><span>分层 Debug</span></div>
   </div>
-</div>
+</article>
 </body>
 </html>

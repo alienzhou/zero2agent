@@ -16,37 +16,37 @@
       <span class="serif">Zero2Agent • 五个问题</span>
       <span class="page-num serif">05</span>
     </div>
-    <div class="title serif">要想清楚的<br>五个问题</div>
-    <div class="subtitle">简单 demo 可以不管，正经做都要答</div>
+    <div class="title serif">把 terminal 做成产品级工具<br>必须回答的五个问题</div>
+    <div class="subtitle">围绕「上下文供给」与「进程生命周期」建立五道机制</div>
     <div class="content prose">
       <ul class="enum">
         <li>
           <span class="n serif">1</span>
-          <div class="qq">命令跑完后，给模型看什么字？</div>
-          <div class="aa">模型只能读字。退出码、状态、输出都要写成一段字。</div>
+          <div class="qq">命令结束后，回执契约包含什么？</div>
+          <div class="aa">将退出码（或中断状态）与输出内容封装进同一份结构化回执，并用边界标签隔离。</div>
         </li>
         <li>
           <span class="n serif">2</span>
-          <div class="qq">输出太多行，塞不进对话怎么办？</div>
-          <div class="aa">太长就存进文件，只告诉文件路径，让模型自己用读文件工具去看。</div>
+          <div class="qq">命令一次打出几千行，塞不进上下文怎么办？</div>
+          <div class="aa">超过阈值时不截断丢弃，而是全量转存临时文件，在回执中返回行数与文件路径供按需检索。</div>
         </li>
         <li>
           <span class="n serif">3</span>
-          <div class="qq">命令跑很久还没停，要等还是停？</div>
-          <div class="aa">工具不会自动帮你杀掉。你可以取消，或转到后台继续跑。</div>
+          <div class="qq">命令长时间不退出，直接超时强杀吗？</div>
+          <div class="aa">不设盲目强杀超时；支持用户随时按 Ctrl-X 取消，或满 10 秒后按 Ctrl-S 转入后台继续跑。</div>
         </li>
         <li>
           <span class="n serif">4</span>
-          <div class="qq">Agent 里跑命令，和你终端里不一样怎么办？</div>
-          <div class="aa">该一样的环境变量要一样；会让界面卡住的那种设置要改掉。</div>
+          <div class="qq">子进程环境变量怎样与开发者终端对齐？</div>
+          <div class="aa">从登录 Shell 采集 PATH 保证命令找得到，同时强制关闭分页器与交互弹窗防止卡死。</div>
         </li>
         <li>
           <span class="n serif">5</span>
-          <div class="qq">转到后台的程序，Agent 关了以后怎么办？</div>
-          <div class="aa">记下来是谁转的；Agent 退出时问你要不要停；默认不停。</div>
+          <div class="qq">转入后台或残留的子进程由谁收尾？</div>
+          <div class="aa">登记后台进程并在退出时询问、异常强杀时由看门狗清理、管道挂死时按 2 秒宽限期收束。</div>
         </li>
       </ul>
-      <p class="p" style="margin-top:26px;font-weight:700;color:#1A1A1A;border-top:2px solid #1A1A1A;padding-top:20px;">下面几页，一个一个讲。</p>
+      <p class="p" style="margin-top:22px;font-weight:700;color:#1A1A1A;border-top:2px solid #1A1A1A;padding-top:18px;">接下来我们逐一拆解这五项设计。</p>
     </div>
   </div>
 </div>
