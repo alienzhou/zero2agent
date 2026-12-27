@@ -1,0 +1,16 @@
+site/chapters/epic01-story002/12-agentic-search.html
+  h_afc6b161d429e0 41,43
+site/course.json
+  h_afc6b161d429e0 528,530
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "085420c81c7f02db5557e6ecf85075111b9bb56b",
+  "prompts": {},
+  "humans": {
+    "h_afc6b161d429e0": {
+      "author": "周鸿轩 <zhouhongxuan@BakMacBook-Pro.local>"
+    }
+  }
+}
